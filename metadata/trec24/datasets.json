@@ -67,11 +67,11 @@
         "other": {}
     },
     "recall": {
-        "corpus": "",
-        "topics": "",
-        "qrels": "",
+      "corpus": "https://trec.nist.gov/data/total-recall/",
+        "topics": "https://trec.nist.gov/data/total-recall/",
+        "qrels": "https://trec.nist.gov/data/total-recall/",
         "ir_datasets": "",
-        "trec_webpage": "",
+        "trec_webpage": "https://trec.nist.gov/data/total-recall/",
         "other": {}
     },
     "domain": {
