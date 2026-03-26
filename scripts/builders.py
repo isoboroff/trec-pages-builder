@@ -184,13 +184,12 @@ def load_all_results(base_path):
 
 
 class MetadataWriter:
-    def __init__(self, base_path, json_input, db_input, bibtex_input):
+    def __init__(self, base_path, bibtex_input, db_input, json_input):
         self.base_path = base_path
         self.bib_dict = self.load_bibtex_files(
             Path(bibtex_input) / 'trec-with-doi.bib', 
             Path(bibtex_input) / 'trec.bib')
         self.engine = create_engine(f"sqlite:///{db_input}")
-        self.abstracts = load_json(Path(json_input) / 'abstracts.json')
         self.json_input = json_input
 
 
@@ -223,13 +222,18 @@ class MetadataWriter:
         
         return bib_dict
 
-
+   
     def parse_publications(self):
         """Parse bibliographic metadata from BibTeX files."""
 
         latex_to_text = LatexNodes2Text()
 
-        for trec, tracks in self.abstracts.items():
+        abstracts = {}
+        for trec_dir in Path(self.base_path).glob('trec*/abstracts.json'):
+            trec = trec_dir.parent.name
+            abstracts[trec] = load_json(trec_dir)
+
+        for trec, tracks in abstracts.items():
             
             metadata_dict = {}
             
@@ -1103,7 +1107,7 @@ class PageBuilder:
             ref_link = f"[`{ref_label}`]({overview_path})"
 
             # Append the link to the appropriate track
-            track_overview.setdefault(fullname, []).append(ref_link)
+            track_overview.setdefault(fullname, []).append((trec_year(trec), ref_link))
 
         # Sort tracks alphabetically (case-insensitive)
         sorted_tracks = dict(sorted(track_overview.items(), key=lambda item: item[0].lower()))
@@ -1111,7 +1115,9 @@ class PageBuilder:
         # Build markdown content for each track
         track_sections = []
         for track_name, trec_links in sorted_tracks.items():
-            links = ' | '.join(trec_links)
+            # Sort links by year in descending order
+            sorted_links = sorted(trec_links, key=lambda x: x[0], reverse=True)
+            links = ' | '.join([link for _, link in sorted_links])
             section = f"#### {track_name}\n{links}\n"
             track_sections.append(section)
 
