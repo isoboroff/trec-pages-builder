@@ -197,4 +197,5 @@ cython_debug/
 db.sqlite
 main.ipynb
 browser/site/*
+browser/docs/*
 .vscode/*
