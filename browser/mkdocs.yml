@@ -78,6 +78,69 @@ nav:
     - Participants: trec-covid/round5/participants.md
     - Runs: trec-covid/round5/runs.md
     - Results: trec-covid/round5/results.md
+- TREC-34 (2025):
+  - Overview: trec34/overview.md
+  - Proceedings: trec34/proceedings.md
+  - Adhoc Video Search:
+    - Overview: trec34/avs/overview.md
+    - Data: trec34/avs/data.md
+    - Participants: trec34/avs/participants.md
+    - Runs: trec34/avs/runs.md
+    - Proceedings: trec34/avs/proceedings.md
+  - BioGen:
+    - Overview: trec34/biogen/overview.md
+    - Data: trec34/biogen/data.md
+    - Participants: trec34/biogen/participants.md
+    - Runs: trec34/biogen/runs.md
+    - Proceedings: trec34/biogen/proceedings.md
+  - Detection, Retrieval, and Augmented Generation for Understanding News (DRAGUN):
+    - Overview: trec34/dragun/overview.md
+    - Data: trec34/dragun/data.md
+    - Participants: trec34/dragun/participants.md
+    - Runs: trec34/dragun/runs.md
+    - Proceedings: trec34/dragun/proceedings.md
+  - Interactive Knowledge Assistance Track (IKAT):
+    - Overview: trec34/ikat/overview.md
+    - Data: trec34/ikat/data.md
+    - Participants: trec34/ikat/participants.md
+    - Runs: trec34/ikat/runs.md
+    - Proceedings: trec34/ikat/proceedings.md
+  - Million LLMs Track (MLLM):
+    - Overview: trec34/mllm/overview.md
+    - Data: trec34/mllm/data.md
+    - Participants: trec34/mllm/participants.md
+    - Runs: trec34/mllm/runs.md
+    - Proceedings: trec34/mllm/proceedings.md
+  - Product Search and Recommendation:
+    - Overview: trec34/product/overview.md
+    - Data: trec34/product/data.md
+    - Participants: trec34/product/participants.md
+    - Runs: trec34/product/runs.md
+    - Proceedings: trec34/product/proceedings.md
+  - Retrieval Augmented Generation (RAG):
+    - Overview: trec34/rag/overview.md
+    - Data: trec34/rag/data.md
+    - Participants: trec34/rag/participants.md
+    - Runs: trec34/rag/runs.md
+    - Proceedings: trec34/rag/proceedings.md
+  - RAG TREC Instrument for Multilingual Evaluation (RAGTIME):
+    - Overview: trec34/ragtime/overview.md
+    - Data: trec34/ragtime/data.md
+    - Participants: trec34/ragtime/participants.md
+    - Runs: trec34/ragtime/runs.md
+    - Proceedings: trec34/ragtime/proceedings.md
+  - Tip of the Tongue (TOT):
+    - Overview: trec34/tot/overview.md
+    - Data: trec34/tot/data.md
+    - Participants: trec34/tot/participants.md
+    - Runs: trec34/tot/runs.md
+    - Proceedings: trec34/tot/proceedings.md
+  - Video Question Answering (VQA):
+    - Overview: trec34/vqa/overview.md
+    - Data: trec34/vqa/data.md
+    - Participants: trec34/vqa/participants.md
+    - Runs: trec34/vqa/runs.md
+    - Proceedings: trec34/vqa/proceedings.md
 - TREC-33 (2024):
   - Overview: trec33/overview.md
   - Proceedings: trec33/proceedings.md
@@ -553,6 +616,7 @@ nav:
     - Proceedings: trec25/realtime/proceedings.md
   - Total Recall:
     - Overview: trec25/recall/overview.md
+    - Data: trec25/recall/data.md
     - Participants: trec25/recall/participants.md
     - Runs: trec25/recall/runs.md
     - Proceedings: trec25/recall/proceedings.md
@@ -612,6 +676,7 @@ nav:
     - Proceedings: trec24/task/proceedings.md
   - Total Recall:
     - Overview: trec24/recall/overview.md
+    - Data: trec24/recall/data.md
     - Participants: trec24/recall/participants.md
     - Runs: trec24/recall/runs.md
     - Proceedings: trec24/recall/proceedings.md
