@@ -31,13 +31,11 @@
             "Passage Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#passage-ranking-dataset",
             "Document Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#document-ranking-dataset"
         },
-        "topics": {
-            "Passage Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#passage-ranking-dataset",
-            "Document Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#document-ranking-dataset"
-        },
+        "topics": "https://msmarco-gkbqakfehxgtezgg.b01.azurefd.net/msmarcoranking/2022_queries.tsv",
         "qrels": {
-            "Passage Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#passage-ranking-dataset",
-            "Document Ranking": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2022#document-ranking-dataset"
+            "Passage Ranking": "https://trec.nist.gov/data/deep/2022.qrels.pass.withDupes.txt",
+            "Passage Ranking, 1->0": "https://trec.nist.gov/data/deep/2022.qrels.pass.withDupes.no1.txt",
+            "Document Ranking": "https://trec.nist.gov/data/deep/2022.qrels.docs.inferred.txtt"
         },
         "ir_datasets": {
             "Passage Ranking": "https://ir-datasets.com/msmarco-passage-v2.html#msmarco-passage-v2/trec-dl-2022",
@@ -56,7 +54,7 @@
             "MS MARCO V2 (Documents)": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2021#document-ranking-dataset"
         },
         "topics": "https://www.treccast.ai/2022/",
-        "qrels": "https://trec.nist.gov/data/cast/qrels-2022.txt",
+        "qrels": "https://trec.nist.gov/data/cast/2022-qrels.txt",
         "ir_datasets": "",
         "trec_webpage": "https://trec.nist.gov/data/cast2022.html",
         "other": {}
