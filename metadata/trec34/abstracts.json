@@ -1,0 +1,1195 @@
+{
+  "ragtime": {
+    "coordinators-trec2025-papers-proc-9": {
+      "file": "Overview_ragtime.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-9",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_ragtime.pdf",
+      "title": "Overview of the TREC 2025 RAGTIME Track",
+      "author": [
+        "Dawn Lawrie",
+        "Sean MacAvaney",
+        "James Mayfield",
+        "Luca Soldaini",
+        "Eugene Yang",
+        "Andrew Yates"
+      ],
+      "abstract": "The principal goal of the RAG TREC Instrument for Multilingual Evaluation (RAGTIME) track at TREC is to study report generation from multilingual source documents. The track has created a document collection containing Arabic, Chinese, English, and Russian news stories. RAGTIME includes three task types: Multilingual Report Generation, English Report Generation, and Multilingual Information Retrieval (MLIR). A total of 125 runs were submitted by 13 participating teams (and as baselines by the track coordinators) for three tasks. This overview describes these three tasks and presents the available results.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-9,\ntitle={Overview of the TREC 2025 RAGTIME Track},\nauthor={Dawn Lawrie and Sean MacAvaney and James Mayfield and Luca Soldaini and Eugene Yang and Andrew Yates},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "AMU-trec2025-papers-proc-1": {
+      "file": "AMU.ragtime.pdf",
+      "pid": "AMU",
+      "key": "AMU-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/AMU.ragtime.pdf",
+      "title": "AMU at TREC 2025 RAGTIME: A Minimalist GPT-5 Baseline for Multilingual Retrieval-Augmented Report Generation",
+      "author": [
+        "Maciej Czajka",
+        "Piotr Jab\u0142onski",
+        "Konrad Pierzynski",
+        "Ryszard Staruch"
+      ],
+      "abstract": "This notebook paper presents the AMU system submitted to the TREC 2025 RAGTIME Track. The goal of our participation was to evaluate how well a minimalist, baseline Retrieval-Augmented Generation (RAG) system can perform on the multilingual report-generation task without using reranking, hybrid retrieval, or task-specific optimization techniques. Our pipeline combines a simple Qdrant vector search with BAAI/bge-m3 embeddings and structured GPT-5 generation. Despite its intentionally lightweight design, the system produces valid citation-grounded JSON reports and achieves stable performance in both internal evaluation and the TREC AutoJudge Pilot. We describe the architecture, prompt design, schema constraints, and evaluation results, demonstrating the viability of a quick baseline approach for the RAGTIME task.",
+      "bibtex": "\n@inproceedings{AMU-trec2025-papers-proc-1,\ntitle={AMU at TREC 2025 RAGTIME: A Minimalist GPT-5 Baseline for Multilingual Retrieval-Augmented Report Generation},\nauthor={Maciej Czajka and Piotr Jab\u0142onski and Konrad Pierzynski and Ryszard Staruch},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "WueRAG-trec2025-papers-proc-1": {
+      "file": "WueRAG.ragtime.pdf",
+      "pid": "WueRAG",
+      "key": "WueRAG-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WueRAG.ragtime.pdf",
+      "title": "WueRAG at RAGTIME 2025: Retrieval, Fusion, and Citation for Grounded Report Generation",
+      "author": [
+        "Julia Wunderle",
+        "Julian Schubert",
+        "Joachim Baumeister",
+        "Andreas Hotho"
+      ],
+      "abstract": "We present WueRAG, a retrieval-augmented generation pipeline for the TREC 2025 RAGTIME English report generation task. Our approach combines query reformulation, remote candidate retrieval, and local per-topic reranking using a hybrid dense and lexical fusion. To ensure citation accuracy, grounding is enforced at two levels: first, through a generation phase that requires bracketed citations for factual claims and second, via a postprocessing filter that removes any remaining unverified sentences. On the official evaluation WueRAG achieved the highest F1 score (0.421) for the english subtask, indicating that combining multi-stage retrieval with explicit grounding constraints can effectively balance attribution accuracy and report quality.",
+      "bibtex": "\n@inproceedings{WueRAG-trec2025-papers-proc-1,\ntitle={WueRAG at RAGTIME 2025: Retrieval, Fusion, and Citation for Grounded Report Generation},\nauthor={Julia Wunderle and Julian Schubert and Joachim Baumeister and Andreas Hotho},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "GenAIus-trec2025-papers-proc-6": {
+      "file": "GenAIus.ragtime.pdf",
+      "pid": "GenAIus",
+      "key": "GenAIus-trec2025-papers-proc-6",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/GenAIus.ragtime.pdf",
+      "title": "Question-Driven Multilingual Retrieval and Report Generation for the RAGTIME Track at TREC 2025",
+      "author": [
+        "Suveyda Yeniterzi",
+        "Reyyan Yeniterzi"
+      ],
+      "abstract": "We present GenAIus\u2019s participation in the TREC 2025 RAGTIME track, focusing on multilingual retrieval and multilingual report generation in the news domain. Our approach follows a question-driven framework in which a set of targeted questions is generated for each report request and used to guide both document retrieval and report synthesis. For retrieval, we rely on the organizers\u2019 multilingual search API and introduce a dynamic merging strategy that allocates an equal retrieval quota per generated question and aggregates scores across repeated document occurrences. For report generation, we explore two pipelines: a question-based approach that generates short, cited answers from multiple retrieved documents and synthesizes them into a final report, and a cluster-based approach that extracts nuggets from retrieved documents, clusters them by semantic similarity, and generates reports grounded in these structured clusters. We experiment with both proprietary and open-source LLMs for question generation, including GPT-4o and Llama3.3-70B. Our submissions achieve strong performance across tasks, including first place in MAP in the multilingual retrieval task and top rankings in several report-generation metrics. These results highlight the effectiveness of question-driven retrieval and structured evidence synthesis for multilingual report generation.",
+      "bibtex": "\n@inproceedings{GenAIus-trec2025-papers-proc-6,\ntitle={Question-Driven Multilingual Retrieval and Report Generation for the RAGTIME Track at TREC 2025},\nauthor={Suveyda Yeniterzi and Reyyan Yeniterzi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "HLTCOE-trec2025-papers-proc-2": {
+      "file": "HLTCOE.dragun.rag.ragtime.pdf",
+      "pid": "HLTCOE",
+      "key": "HLTCOE-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/HLTCOE.dragun.rag.ragtime.pdf",
+      "title": "HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen",
+      "author": [
+        "Laura Dietz",
+        "Bryan Li",
+        "James Mayfield",
+        "Dawn Lawrie",
+        "Eugene Yang",
+        "William Walden"
+      ],
+      "abstract": "The HLTCOE Evaluation team participated in several tracks focused on Retrieval-Augmented Generation (RAG), including RAG, RAGTIME, DRAGUN, and BioGen. Drawing inspiration from recent work on nugget-based evaluations, we introduce the Crucible system, which scrambles the traditional retrieval \u2192 generation \u2192 evaluation workflow of a RAG task by automatically curating a set of high-quality question-answer pairs (nuggets) from retrieved documents and then conditioning generation on this set. This not only enables us to study how effectively we can recover the set of gold nuggets for each request but additionally how nugget set quality impacts final performance.",
+      "bibtex": "\n@inproceedings{HLTCOE-trec2025-papers-proc-2,\ntitle={HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen},\nauthor={Laura Dietz and Bryan Li and James Mayfield and Dawn Lawrie and Eugene Yang and William Walden},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UvA-trec2025-papers-proc-1": {
+      "file": "UvA.ragtime.pdf",
+      "pid": "UvA",
+      "key": "UvA-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UvA.ragtime.pdf",
+      "title": "Improving Completeness in Deep Research Agents through Targeted Enrichment",
+      "author": [
+        "Jesse Wonnink"
+      ],
+      "abstract": "Deep research agents represent a significant advance in AI-assisted information synthesis, capable of conducting comprehensive investigations that traditionally required substantial human effort. However, ensuring completeness in automatically generated research reports remains challenging: existing systems rely on ad-hoc query decomposition through prompt engineering, providing no formal guarantees about coverage or diversity, and evaluation frameworks often assess single dimensions rather than holistic report quality. This thesis addresses these limitations through three primary contributions. First, we propose a multi-dimensional framework that operationalizes completeness as three interdependent aspects: coverage (breadth and relevance of information), grounding (citation accuracy and factual consistency), and presentation quality (clarity and structural coherence). Second, we present HERO (High Enrichment Retrieval Orchestrator), a hierarchical deep research architecture that combines submodular optimization for query diversification with a novel two-stage enrichment mechanism that identifies and addresses information gaps through targeted follow-up investigation. Third, we conduct comprehensive evaluation across both academic (ScholarQABench) and general knowledge (DeepResearchGym) domains, enabling holistic evaluation of Deep Research agents. HERO achieves state-of-the-art performance on both benchmarks, with the highest coverage metrics (Key Point Recall of 67.63 on DeepResearchGym), strongest grounding (Citation F1: 91.57), and superior presentation quality scores. Ablation studies reveal that submodular optimization and hierarchical enrichment each contribute distinct improvements, with synergistic effects when combined. However, important limitations remain: our analysis reveals systematic sycophantic bias where the system adapts argumentative positions to match query framing, demonstrating that architectural improvements alone cannot overcome inherent behavioral patterns in foundation models.",
+      "bibtex": "\n@inproceedings{UvA-trec2025-papers-proc-1,\ntitle={Improving Completeness in Deep Research Agents through Targeted Enrichment},\nauthor={Jesse Wonnink},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "IDACCS-trec2025-papers-proc-1": {
+      "file": "IDACCS.rag.ragtime.pdf",
+      "pid": "IDACCS",
+      "key": "IDACCS-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/IDACCS.rag.ragtime.pdf",
+      "title": "Team IDACCS at TREC 2025: RAG and RAGTIME Tracks",
+      "author": [
+        "John M. Conroy",
+        "Mike Green",
+        "Neil P. Molino",
+        "Yue \u201cRay\u201d Wang",
+        "Julia S. Yang"
+      ],
+      "abstract": "This paper gives an overview of team IDA/CCS\u2019s submissions to the 2025 TREC RAG and RAGTIME tracks. Our approach builds on our 2024 RAG (team LAS) and NeuCLIR (team IDA/CCS) approaches. We started with the 2024 NeuCLIR task, fine-tuning it for the NeuCLIR pilot data. We then adapted this approach for both the RAGTIME and RAG generation task submissions. As the 2025 RAGTIME task is multilingual, instead of cross-lingual like 2024, it was natural to look at stratified retrieval and compare it to a multilingual ranking using the NeuCLIR pilot data. We found that stratified query retrieval with reranking, adapted from our RAG 2024 work, was particularly helpful for generating reports within 2K and 10K character limits. In addition, we show work on improving extraction, using occams and attribution. Finally, we include a detailed meta-analysis of the automatic and semi-automatic metrics.",
+      "bibtex": "\n@inproceedings{IDACCS-trec2025-papers-proc-1,\ntitle={Team IDACCS at TREC 2025: RAG and RAGTIME Tracks},\nauthor={John M. Conroy and Mike Green and Neil P. Molino and Yue \u201cRay\u201d Wang and Julia S. Yang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ncsu-las-trec2025-papers-proc-1": {
+      "file": "ncsu-las.rag.ragtime.pdf",
+      "pid": "ncsu-las",
+      "key": "ncsu-las-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ncsu-las.rag.ragtime.pdf",
+      "title": "Laboratory for Analytic Sciences in TREC 2025 RAG and RAGTIME Tracks",
+      "author": [
+        "Yue Wang",
+        "John M. Conroy",
+        "Neil Molino",
+        "Julia Yang",
+        "Mike Green"
+      ],
+      "abstract": "This report describes submissions by the Laboratory for Analytic Sciences to the TREC 2025 RAG and RAGTime tracks. By leveraging autonomous agent workflows, including query decomposition, planner-executor architectures, and ensemble retrieval techniques (e.g., BM25, SPLADE, T5 sentence embeddings), we examine whether \u201cAgentic RAG\u201d can surpass traditional RAG systems in terms of retrieval relevance, groundedness, factuality, and citation quality. Our evaluations using Open-RAG-Eval, Autonuggetizer, and other metrics indicate gains in nugget coverage, groundedness and citation accuracy, albeit with trade-offs in retrieval relevance and factual consistency. In addition, we explored trade-offs in retrieval methodologies for the TREC RAG retrieval-only task, and agentic generation for the Report Generation task in RAGTIME.",
+      "bibtex": "\n@inproceedings{ncsu-las-trec2025-papers-proc-1,\ntitle={Laboratory for Analytic Sciences in TREC 2025 RAG and RAGTIME Tracks},\nauthor={Yue Wang and John M. Conroy and Neil Molino and Julia Yang and Mike Green},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "DUTH-trec2025-papers-proc-2": {
+      "file": "DUTH.ragtime.pdf",
+      "pid": "DUTH",
+      "key": "DUTH-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DUTH.ragtime.pdf",
+      "title": "Hybrid Sparse-Neural Fusion for Passage Retrieval",
+      "author": [
+        "Georgios Arampatzis",
+        "Avi Arampatzis"
+      ],
+      "abstract": "This paper studies multilingual information retrieval (MLIR) and report generation under retrieval-augmented evaluation settings, with an emphasis on robustness, reproducibility, and interpretability. We focus on efficient and lightweight transformer-based cross-encoder architectures for passage re-ranking in a multilingual retrieval scenario. Our approach follows a two-stage retrieval framework. In the first stage, BM25 is used for initial candidate selection, while in the second stage lightweight transformer-based cross-encoders (MiniLM, ELECTRA, and TinyBERT) are applied for passage re-ranking. To integrate multiple model predictions, we employ Reciprocal Rank Fusion (RRF), enabling robust aggregation across heterogeneous ranking signals. Unlike multilingual fine-tuning or agent-based approaches, our system relies exclusively on English-only cross-encoders applied in a zero-shot setting. This design allows us to assess the cross-lingual generalization capacity of compact re-ranking models under strict efficiency and reproducibility constraints. Experimental results on the validation phase show that, while our runs do not match the absolute effectiveness of large-scale multi-agent or generative systems, they achieve stable and interpretable performance given their lightweight architecture. Overall, the findings highlight the trade-off between retrieval effectiveness and computational efficiency, and demonstrate that compact re-ranking architectures combined with simple fusion strategies remain viable baselines for multilingual retrieval in low-resource and efficiency-constrained settings.",
+      "bibtex": "\n@inproceedings{DUTH-trec2025-papers-proc-2,\ntitle={Hybrid Sparse-Neural Fusion for Passage Retrieval},\nauthor={Georgios Arampatzis and Avi Arampatzis},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "mllm": {
+    "coordinators-trec2025-papers-proc-8": {
+      "file": "Overview_mllm.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-8",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_mllm.pdf",
+      "title": "OVERVIEW OF THE TREC 2025 MILLION LARGE LANGUAGE MODELS TRACK",
+      "author": [
+        "Evangelos Kanoulas",
+        "Panagiotis Eustratiadis",
+        "Jamie Callan",
+        "Mark Sanderson",
+        "Yongkang Li",
+        "Jingfen Qiao",
+        "Gabrielle Poerwawinata",
+        "Vaishali Pal"
+      ],
+      "abstract": "Agentic AI envisions ecosystems of intelligent agents collaboratively solving complex tasks with minimal human intervention. In such ecosystems, each agent possesses specialized expertise, making effective expert selection central to overall system performance. While most current approaches assume a small number of well-documented models, real-world expertise is far more diverse and cannot be adequately captured through static metadata or hand-written descriptions. We anticipate a future with millions of specialized language models (LLMs), each excelling in different domains or problem types. Rather than relying on predefined capability statements, we propose a retrieval-based paradigm in which an assistant agent infers expertise dynamically by examining models\u2019 observable behavior. Upon receiving a user query, the assistant ranks candidate LLMs based on demonstrated competence, enabling efficient and adaptive expert selection. The TREC Million LLM Track operationalizes this paradigm by shifting the retrieval target from documents to expert LLMs. Participants are given a discovery set consisting of queries, answers, and log-probabilities from more than one thousand LLMs, and are challenged to infer meaningful expertise representations for each model. Given an unseen test query, systems must then rank the LLMs according to their expected performance, providing the first large-scale benchmark for expertise retrieval in agentic AI.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-8,\ntitle={OVERVIEW OF THE TREC 2025 MILLION LARGE LANGUAGE MODELS TRACK},\nauthor={Evangelos Kanoulas and Panagiotis Eustratiadis and Jamie Callan and Mark Sanderson and Yongkang Li and Jingfen Qiao and Gabrielle Poerwawinata and Vaishali Pal},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "uvairlab-trec2025-papers-proc-1": {
+      "file": "uvairlab.mllm.pdf",
+      "pid": "uvairlab",
+      "key": "uvairlab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/uvairlab.mllm.pdf",
+      "title": "Discovering Expert LLMs via Next-Token Log Probabilities and Supervised Ranking",
+      "author": [
+        "Gabrielle Poerwawinata",
+        "Jingfen Qiao"
+      ],
+      "abstract": "The Million LLMs Track (TREC Million LLMs) focuses on methods for ranking large language models (LLMs) based on their expected ability to answer a given query. As tasks increasingly require a combination of both general-purpose and domain-specific models, it is vital to predict which LLM is best suited for a given query without needing to query each model directly. We propose a supervised learning-to-rank approach that exploits next-token log probabilities from pre-generated responses as zero-cost pseudo-relevance signals. For each (query, LLM) pair, we derive a soft relevance label from the mean next-token log probability of the model\u2019s prior response, indicating the model\u2019s confidence as a proxy for answer quality. A LightGBM-based LambdaRank model is trained on feature vectors combining query embeddings (Sentence-BERT), categorical LLM identifiers, and global token-level statistics filtered at the top percentile. On the TREC Million LLMs test set, our best configuration achieves NDCG@10 of 0.3695, substantially outperforming tag-based (0.013) and response-based (0.195) baselines. Our ablation analysis shows that LLM-level statistics contribute more to ranking quality than query-specific embeddings, suggesting that global model capability is a dominant signal in the current evaluation setting.",
+      "bibtex": "\n@inproceedings{uvairlab-trec2025-papers-proc-1,\ntitle={Discovering Expert LLMs via Next-Token Log Probabilities and Supervised Ranking},\nauthor={Gabrielle Poerwawinata and Jingfen Qiao},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UDInfo-trec2025-papers-proc-1": {
+      "file": "UDInfo.mllm.pdf",
+      "pid": "UDInfo",
+      "key": "UDInfo-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UDInfo.mllm.pdf",
+      "title": "How to Choose the Right LLM? Exploring Methods for the Million LLMs Track",
+      "author": [
+        "Catalina Riano",
+        "Hui Fang"
+      ],
+      "abstract": "This report explains our submission to the Million LLMs Track and outlines the methods we implemented for the task. Our approaches primarily adapt known established techniques, tailoring them to the targets of the track and the characteristics of the provided data. In this document, we describe the different strategies implemented and their details, while also providing context on the formulation, datasets, and evaluation of the task. Although official results are not yet available, the methods explored here aim to further the understanding of the techniques capable of selecting the most appropriate LLMs for a given query.",
+      "bibtex": "\n@inproceedings{UDInfo-trec2025-papers-proc-1,\ntitle={How to Choose the Right LLM? Exploring Methods for the Million LLMs Track},\nauthor={Catalina Riano and Hui Fang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "SRCB-trec2025-papers-proc-1": {
+      "file": "SRCB.mllm.tot.pdf",
+      "pid": "SRCB",
+      "key": "SRCB-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/SRCB.mllm.tot.pdf",
+      "title": "SRCB at TREC 2025: Million LLMs and Tip-of-the-Tongue Tracks",
+      "author": [
+        "Hongyu Li",
+        "Yuming Zhang",
+        "Junyu Zhou",
+        "Yongwei Zhang",
+        "Shanshan Jiang",
+        "Bin Dong"
+      ],
+      "abstract": "This paper reports the performance of SRCB\u2019s system in the Million LLMs and Tip-of-the-Tongue tracks. For the Million LLM Track, we mainly rely on powerful LLMs and various methods to construct the missing training labels. And then, we use the constructed training data and devise several approaches to achieve the ranking target and conduct experiments. For the Tip-of-the-Tongue task, we propose a retrieval framework that integrates dense and LLM-based components. Original queries are transformed into cue lists, and additional data are used to fine-tune both the dense retriever and re-ranker. Furthermore, retrieval results from LLMs are incorporated to supplement the reranker, and the final ranking is produced using an LLM reranker.",
+      "bibtex": "\n@inproceedings{SRCB-trec2025-papers-proc-1,\ntitle={SRCB at TREC 2025: Million LLMs and Tip-of-the-Tongue Tracks},\nauthor={Hongyu Li and Yuming Zhang and Junyu Zhou and Yongwei Zhang and Shanshan Jiang and Bin Dong},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "GenAIus-trec2025-papers-proc-3": {
+      "file": "GenAIus.mllm.pdf",
+      "pid": "GenAIus",
+      "key": "GenAIus-trec2025-papers-proc-3",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/GenAIus.mllm.pdf",
+      "title": "Finding the Right LLM: Expert Retrieval for Model Ranking in the TREC 2025 Million LLM Track",
+      "author": [
+        "Reyyan Yeniterzi",
+        "Suveyda Yeniterzi"
+      ],
+      "abstract": "We address the Million LLM ranking task by formulating it as an expert retrieval problem and adapting established Information Retrieval techniques to estimate the expertise of large language models. Our approach centers on two families of methods: a profile-based strategy that aggregates all query\u2013response pairs from each LLM into a unified representation, and document-based strategies that operate either at the response level or at the query level. Before applying these models, we introduce a two-stage data filtering pipeline to remove uninformative and low-confidence responses, yielding a cleaner signal for expertise estimation. Experimental results on the development set show that response-based aggregation provides the most fine-grained and reliable ranking of LLMs, outperforming both profile-based and question-based variants. Guided by these findings, we prepared five submissions combining different retrieval, filtering, and aggregation configurations, including a re-ranking variant using naver-splade-v3. Our study demonstrates that classical expert retrieval methods, when adapted appropriately, can effectively model and rank LLM expertise.",
+      "bibtex": "\n@inproceedings{GenAIus-trec2025-papers-proc-3,\ntitle={Finding the Right LLM: Expert Retrieval for Model Ranking in the TREC 2025 Million LLM Track},\nauthor={Reyyan Yeniterzi and Suveyda Yeniterzi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "rag": {
+    "cfdalab-trec2025-papers-proc-2": {
+      "file": "cfdalab.rag.pdf",
+      "pid": "cfdalab",
+      "key": "cfdalab-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/cfdalab.rag.pdf",
+      "title": "CFDA at TREC 2025 Retrieval-Augmented Generation Track (RAG)",
+      "author": [
+        "Che-Cheng Wu",
+        "Po-Jen Ko",
+        "Chuan-Chun Tseng",
+        "Shao-Hua Wu",
+        "Pei-Ju Hsieh",
+        "Li-Yang Chang",
+        "Ming-Feng Tsai",
+        "Chuan-Ju Wang"
+      ],
+      "abstract": "We present a unified retrieval-augmented generation framework for the TREC 2025 RAG Track, addressing key challenges in both retrieval and answer generation for large language models. Our multi-stage retrieval pipeline combines lexical and neural methods through reciprocal rank fusion, integrates nugget-based query decomposition, and applies dense and late-interaction reranking to maximize evidence recall and coverage. For answer generation, we introduce a hierarchical two-level citation process: concise, evidence-grounded answers are first produced for sub-queries and then synthesized into a final response with explicit sentence-level attribution. Evaluation uses nugget-based autograder metrics such as Union Nuggets Coverage and Sentence-Support Rate to jointly assess factual coverage and attribution quality. Experiments on the official TREC RAG benchmark demonstrate that our dual-pipeline approach achieves substantial improvements in retrieval recall, answer faithfulness, and citation reliability compared to strong baselines. These results highlight the effectiveness of structured hybrid retrieval and compositional generation for building reliable and transparent RAG systems.",
+      "bibtex": "\n@inproceedings{cfdalab-trec2025-papers-proc-2,\ntitle={CFDA at TREC 2025 Retrieval-Augmented Generation Track (RAG)},\nauthor={Che-Cheng Wu and Po-Jen Ko and Chuan-Chun Tseng and Shao-Hua Wu and Pei-Ju Hsieh and Li-Yang Chang and Ming-Feng Tsai and Chuan-Ju Wang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-7": {
+      "file": "Overview_rag.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-7",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_rag.pdf",
+      "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+      "author": [
+        "Shivani Upadhyay",
+        "Nandan Thakur",
+        "Ronak Pradeep",
+        "Nick Craswell",
+        "Daniel Campos",
+        "Jimmy Lin"
+      ],
+      "abstract": "The second edition of the TREC Retrieval Augmented Generation (RAG) Track advances research on systems that integrate retrieval and generation to address complex, real-world information needs. Building on the foundation of the inaugural 2024 track, this year\u2019s challenge introduces long, multi-sentence narrative queries to better reflect the deep search task with the growing demand for reasoning-driven responses. Participants are tasked with designing pipelines that combine retrieval and generation while ensuring transparency and factual grounding. The track leverages the MS MARCO V2.1 corpus and employs a multi-layered evaluation framework encompassing relevance assessment, response completeness, attribution verification, and agreement analysis. By emphasizing multi-faceted narratives and attribution-rich answers from over 150 submissions this year, the TREC 2025 RAG Track aims to foster innovation in creating trustworthy, context-aware systems for retrieval augmented generation.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-7,\ntitle={Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track},\nauthor={Shivani Upadhyay and Nandan Thakur and Ronak Pradeep and Nick Craswell and Daniel Campos and Jimmy Lin},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "NIT_Agartala-trec2025-papers-proc-1": {
+      "file": "NIT Agartala.rag.pdf",
+      "pid": "NIT Agartala",
+      "key": "NIT_Agartala-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/NIT Agartala.rag.pdf",
+      "title": "NITATREC at TREC RAG 2025: A Report on Exploring Sparse, Dense, and Hybrid Retrieval for Retrieval-Augmented Generation",
+      "author": [
+        "Aparajita Sinha",
+        "Kunal Chakma"
+      ],
+      "abstract": "This paper describes our participation in the TREC RAG 2025 shared task, which investigates Retrieval-Augmented methods for addressing complex information needs using the MS MARCO v2.1 document and segment collections. We submitted systems to all four subtasks: Retrieval (R), Augmented Generation (AG), Retrieval-Augmented Generation (RAG), and Relevance Judgment. For the retrieval task, we explored three approaches: a lexical BM25 baseline, a dense retrieval model based on DPR embeddings, and a hybrid pipeline combining sparse and dense retrieval with cross-encoder reranking. For the generation tasks, we employed an instruction-tuned language model to produce evidence-grounded responses with citations. Experimental results show that the hybrid retrieval system achieves the best performance, obtaining a MAP of 0.1037, an nDCG@30 of 0.527, and a Recall@100 of 0.158. In the generation tasks, the RAG system achieved a Strict Vital Score of 0.19 and a Weighted Precision/Recall of 0.472. In contrast, the AG submission had a weighted precision/recall of 0.481. These results highlight the importance of combining lexical and semantic retrieval signals to improve Retrieval-Augmented Generation.",
+      "bibtex": "\n@inproceedings{NIT_Agartala-trec2025-papers-proc-1,\ntitle={NITATREC at TREC RAG 2025: A Report on Exploring Sparse, Dense, and Hybrid Retrieval for Retrieval-Augmented Generation},\nauthor={Aparajita Sinha and Kunal Chakma},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "uogTr-trec2025-papers-proc-1": {
+      "file": "uogTr.rag.pdf",
+      "pid": "uogTr",
+      "key": "uogTr-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/uogTr.rag.pdf",
+      "title": "Processing Queries with Complex Information Needs: University of Glasgow Terrier Team at TREC RAG 2025",
+      "author": [
+        "Fangzheng Tian",
+        "Debasis Ganguly",
+        "Craig Macdonald"
+      ],
+      "abstract": "In our participation in the TREC 2025 Retrieval-Augmented Generation (RAG) Track, we investigate how existing RAG frameworks can be adapted to answer descriptive queries with complex information needs. Unlike short topical queries, TREC RAG 2025 queries are expressed as paragraph-length descriptions that often involve multiple aspects of a topic. To address this setting, we adapt two existing RAG paradigms: (1) a single-hop RAG pipeline that decomposes the original query into sub-queries and answers them independently, and (2) an iterative agentic RAG pipeline that decomposes and answers sub-queries in a cascading manner. We submitted 2 runs that instantiated these two paradigms. Our results show that directly adapting existing RAG systems designed for short queries provides a practical baseline for this task, but remains limited by the quality of query decomposition and long-horizon generation. According to the evaluation results, the generated answers often address only part of the original information need and fail to cover some vital nuggets. These findings highlight the limitations of current RAG frameworks when applied to complex, multi-aspect queries and suggest directions for future research on query decomposition and generation strategies in this emerging setting.",
+      "bibtex": "\n@inproceedings{uogTr-trec2025-papers-proc-1,\ntitle={Processing Queries with Complex Information Needs: University of Glasgow Terrier Team at TREC RAG 2025},\nauthor={Fangzheng Tian and Debasis Ganguly and Craig Macdonald},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "WING-II-trec2025-papers-proc-1": {
+      "file": "WING-II.rag.pdf",
+      "pid": "WING-II",
+      "key": "WING-II-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WING-II.rag.pdf",
+      "title": "Submodular Evidence Selection for Grounded Answer Generation in TREC RAG 2025",
+      "author": [
+        "Zizhen Li",
+        "Hai-Tao Yu"
+      ],
+      "abstract": "This paper describes and analyzes four submissions to the TREC 2025 Retrieval-Augmented Generation Answer Generation (AG) task. All runs use the organizer-provided top-100 retrieved segments and differ only in evidence selection, answer construction, and post-hoc refinement. The primary system combines greedy submodular evidence selection, evidence-card compression, and citation-first answer generation, while three companion runs test post-hoc rewriting and a lighter concatenation-style baseline. On the organizer\u2019s AG scores, the primary system family achieves the strongest coverage-oriented results, reaching a strict vital score of 0.35 and sub coverage of 0.51, compared with 0.18 and 0.37 for the unrefined concatenation baseline. Adding a refiner to the primary system preserves those two scores while improving weighted precision and weighted recall from 0.578 to 0.690. A refiner applied to the concatenation baseline reaches the highest weighted scores in the released package, but on weaker strict vital and sub coverage. Taken together, the results suggest that upstream evidence selection and grounding decisions matter more than surface-level rewriting for strong AG performance.",
+      "bibtex": "\n@inproceedings{WING-II-trec2025-papers-proc-1,\ntitle={Submodular Evidence Selection for Grounded Answer Generation in TREC RAG 2025},\nauthor={Zizhen Li and Hai-Tao Yu},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "grilllab-trec2025-papers-proc-1": {
+      "file": "grilllab.ikat.rag.pdf",
+      "pid": "grilllab",
+      "key": "grilllab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/grilllab.ikat.rag.pdf",
+      "title": "GRILL Lab at TREC 2025: Agentic Iterative Retrieval and Gap-Aware Refinement for TREC IKAT and TREC RAG",
+      "author": [
+        "Paul Owoicho",
+        "Jeff Dalton"
+      ],
+      "abstract": "This paper describes the GRILL Lab\u2019s participation in the TREC 2025 Interactive Knowledge Assistance Track (IKAT) and the Retrieval-Augmented Generation (RAG) track, covering four sub-tasks: IKAT Passage Ranking/Response Generation, IKAT Simulation, RAG Retrieval Only, and RAG Full. Our approach centres on a modular, agentic pipeline that pursues high recall through iterative feedback. The system proceeds in three stages: (1) initial candidate generation via BM25; (2) document expansion using Query-by-Document techniques; and (3) an LLM-driven gap analysis phase in which the model identifies informational gaps and formulates supplementary queries. A key architectural feature is a fine-tuned GPT-4.1 nano binary relevance filter, trained on TREC CAsT 2022 and IKAT 2023 relevance judgments, which prunes irrelevant documents between each stage to contain topic drift.",
+      "bibtex": "\n@inproceedings{grilllab-trec2025-papers-proc-1,\ntitle={GRILL Lab at TREC 2025: Agentic Iterative Retrieval and Gap-Aware Refinement for TREC IKAT and TREC RAG},\nauthor={Paul Owoicho and Jeff Dalton},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ii_research-trec2025-papers-proc-1": {
+      "file": "ii_research.rag.pdf",
+      "pid": "ii_research",
+      "key": "ii_research-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ii_research.rag.pdf",
+      "title": "IIUoT at TREC 2025 Retrieval-Augmented Generation Track",
+      "author": [
+        "YATING ZHANG",
+        "HAITAO YU"
+      ],
+      "abstract": "In this paper, we present the University of Tsukuba\u2019s submission to the TREC 2024 Retrieval-Augmented Generation (RAG) Track. Our work addresses the critical challenges of retrieval instability in deep candidate pools and the prevalent issue of hallucinated attributions in Large Language Models (LLMs). We propose a unified framework that tightly couples a progressive retrieval strategy with an evidence-constrained generation mechanism. To handle the limitations of context windows during retrieval, we employ a listwise LLM-based reranker utilizing a sliding window approach, effectively balancing recall and precision across broad document lists. In the generation phase, we introduce a method for claim-citation alignment that enforces a strict structural dependency, ensuring that every generated statement is immediately preceded by and grounded in a specific reference. By constraining the generation process to verified evidence indices, our system aims to produce highly attributable and factually consistent responses for open-domain information needs.",
+      "bibtex": "\n@inproceedings{ii_research-trec2025-papers-proc-1,\ntitle={IIUoT at TREC 2025 Retrieval-Augmented Generation Track},\nauthor={YATING ZHANG and HAITAO YU},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "GenAIus-trec2025-papers-proc-4": {
+      "file": "GenAIus.rag.pdf",
+      "pid": "GenAIus",
+      "key": "GenAIus-trec2025-papers-proc-4",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/GenAIus.rag.pdf",
+      "title": "From Nuggets to Clusters: Multi-Level Evidence Structuring for the TREC 2025 RAG Track",
+      "author": [
+        "Reyyan Yeniterzi",
+        "Suveyda Yeniterzi"
+      ],
+      "abstract": "We present GenAIus\u2019s participation in the TREC RAG track, focusing on the augmented generation and relevance judgment tasks. For augmented generation, we build two LLM-based pipelines: a nugget-based approach that converts passages into concise evidence units for response generation, and a cluster-based approach that groups nuggets by subtopic before synthesizing a citation-grounded answer. For the relevance judgment task, we reuse the nuggets, clusters, and generated responses to automatically score passage relevance. We develop five ranking methods based on nugget counts, length-normalized nugget counts, cluster membership, unique cluster coverage, and citation frequency.",
+      "bibtex": "\n@inproceedings{GenAIus-trec2025-papers-proc-4,\ntitle={From Nuggets to Clusters: Multi-Level Evidence Structuring for the TREC 2025 RAG Track},\nauthor={Reyyan Yeniterzi and Suveyda Yeniterzi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "tus-trec2025-papers-proc-1": {
+      "file": "tus.rag.pdf",
+      "pid": "tus",
+      "key": "tus-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf",
+      "title": "Keystone-Docs RAG at TREC 2025: Coverage-Aware Few-Document Augmentation via Narrative Decomposition",
+      "author": [
+        "Yukio Uematsu",
+        "Koyuki Otani",
+        "Tomoyuki Shiroyama",
+        "Masaaki Tsuchida"
+      ],
+      "abstract": "This study hypothesized that excessive context concatenation in long-context RAG degrades readability and consequently reduces answer performance. Based on this concern, we redefined the role of RAG to select a small but high-quality set of evidence (Keystone-Docs). This design philosophy aligns with the goal of enabling the LLM to reason and summarize coherently without compromising the multiple arguments of the Narrative. To verify the effectiveness of this Keystone-Docs RAG, we implemented a framework incorporating the following key elements and submitted Runs to the TREC RAG Track: Narrative Decomposition, Retrieval-level Fusion, and Answer-level Fusion. Our proposed paradigm of \u201cproviding necessary and sufficient context in a readable format\u201d offers a practical and reproducible improvement in input design to maximize the capabilities of long-context LLMs.",
+      "bibtex": "\n@inproceedings{tus-trec2025-papers-proc-1,\ntitle={Keystone-Docs RAG at TREC 2025: Coverage-Aware Few-Document Augmentation via Narrative Decomposition},\nauthor={Yukio Uematsu and Koyuki Otani and Tomoyuki Shiroyama and Masaaki Tsuchida},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "HLTCOE-trec2025-papers-proc-2": {
+      "file": "HLTCOE.dragun.rag.ragtime.pdf",
+      "pid": "HLTCOE",
+      "key": "HLTCOE-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/HLTCOE.dragun.rag.ragtime.pdf",
+      "title": "HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen",
+      "author": [
+        "Laura Dietz",
+        "Bryan Li",
+        "James Mayfield",
+        "Dawn Lawrie",
+        "Eugene Yang",
+        "William Walden"
+      ],
+      "abstract": "The HLTCOE Evaluation team participated in several tracks focused on Retrieval-Augmented Generation (RAG), including RAG, RAGTIME, DRAGUN, and BioGen. Drawing inspiration from recent work on nugget-based evaluations, we introduce the Crucible system, which scrambles the traditional retrieval \u2192 generation \u2192 evaluation workflow of a RAG task by automatically curating a set of high-quality question-answer pairs (nuggets) from retrieved documents and then conditioning generation on this set. This not only enables us to study how effectively we can recover the set of gold nuggets for each request but additionally how nugget set quality impacts final performance.",
+      "bibtex": "\n@inproceedings{HLTCOE-trec2025-papers-proc-2,\ntitle={HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen},\nauthor={Laura Dietz and Bryan Li and James Mayfield and Dawn Lawrie and Eugene Yang and William Walden},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "MITLL-trec2025-papers-proc-1": {
+      "file": "MITLL.rag.pdf",
+      "pid": "MITLL",
+      "key": "MITLL-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/MITLL.rag.pdf",
+      "title": "MIT Lincoln Laboratory at TREC 2025 Retrieval-Augmented Generation Track",
+      "author": [
+        "Daniel Gwon",
+        "Kynnedy Smith",
+        "Nour Jedidi"
+      ],
+      "abstract": "This paper describes MIT Lincoln Laboratory\u2019s participation in the TREC 2025 RAG track. We made submissions to each of the Retrieval (R) and Retrieval-Augmented Generation (RAG) tasks. We focused primarily on various steps in the retrieval pipeline and used a strong, proprietary LLM for the generation step. We describe a multistage retrieval pipeline that combines query decomposition, learned sparse retrieval, and pointwise reranking to retrieve the highest-quality ranked list prior to generation. The LLM uses the ranked list to generate a response with citations using a standard prompt.",
+      "bibtex": "\n@inproceedings{MITLL-trec2025-papers-proc-1,\ntitle={MIT Lincoln Laboratory at TREC 2025 Retrieval-Augmented Generation Track},\nauthor={Daniel Gwon and Kynnedy Smith and Nour Jedidi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "IDACCS-trec2025-papers-proc-1": {
+      "file": "IDACCS.rag.ragtime.pdf",
+      "pid": "IDACCS",
+      "key": "IDACCS-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/IDACCS.rag.ragtime.pdf",
+      "title": "Team IDACCS at TREC 2025: RAG and RAGTIME Tracks",
+      "author": [
+        "John M. Conroy",
+        "Mike Green",
+        "Neil P. Molino",
+        "Yue \u201cRay\u201d Wang",
+        "Julia S. Yang"
+      ],
+      "abstract": "This paper gives an overview of team IDA/CCS\u2019s submissions to the 2025 TREC RAG and RAGTIME tracks. Our approach builds on our 2024 RAG (team LAS) and NeuCLIR (team IDA/CCS) approaches. We started with the 2024 NeuCLIR task, fine-tuning it for the NeuCLIR pilot data. We then adapted this approach for both the RAGTIME and RAG generation task submissions. As the 2025 RAGTIME task is multilingual, instead of cross-lingual like 2024, it was natural to look at stratified retrieval and compare it to a multilingual ranking using the NeuCLIR pilot data. We found that stratified query retrieval with reranking, adapted from our RAG 2024 work, was particularly helpful for generating reports within 2K and 10K character limits. In addition, we show work on improving extraction, using occams and attribution. Finally, we include a detailed meta-analysis of the automatic and semi-automatic metrics.",
+      "bibtex": "\n@inproceedings{IDACCS-trec2025-papers-proc-1,\ntitle={Team IDACCS at TREC 2025: RAG and RAGTIME Tracks},\nauthor={John M. Conroy and Mike Green and Neil P. Molino and Yue \u201cRay\u201d Wang and Julia S. Yang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ncsu-las-trec2025-papers-proc-1": {
+      "file": "ncsu-las.rag.ragtime.pdf",
+      "pid": "ncsu-las",
+      "key": "ncsu-las-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ncsu-las.rag.ragtime.pdf",
+      "title": "Laboratory for Analytic Sciences in TREC 2025 RAG and RAGTIME Tracks",
+      "author": [
+        "Yue Wang",
+        "John M. Conroy",
+        "Neil Molino",
+        "Julia Yang",
+        "Mike Green"
+      ],
+      "abstract": "This report describes submissions by the Laboratory for Analytic Sciences to the TREC 2025 RAG and RAGTime tracks. By leveraging autonomous agent workflows, including query decomposition, planner-executor architectures, and ensemble retrieval techniques (e.g., BM25, SPLADE, T5 sentence embeddings), we examine whether \u201cAgentic RAG\u201d can surpass traditional RAG systems in terms of retrieval relevance, groundedness, factuality, and citation quality. Our evaluations using Open-RAG-Eval, Autonuggetizer, and other metrics indicate gains in nugget coverage, groundedness and citation accuracy, albeit with trade-offs in retrieval relevance and factual consistency. In addition, we explored trade-offs in retrieval methodologies for the TREC RAG retrieval-only task, and agentic generation for the Report Generation task in RAGTIME.",
+      "bibtex": "\n@inproceedings{ncsu-las-trec2025-papers-proc-1,\ntitle={Laboratory for Analytic Sciences in TREC 2025 RAG and RAGTIME Tracks},\nauthor={Yue Wang and John M. Conroy and Neil Molino and Julia Yang and Mike Green},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UTokyo-trec2025-papers-proc-1": {
+      "file": "UTokyo.rag.pdf",
+      "pid": "UTokyo",
+      "key": "UTokyo-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UTokyo.rag.pdf",
+      "title": "UTokyo-HitU at TREC 2025 RAG Track: HyDE-Enhanced Sparse-Dense Retrieval Fusion with LLM Reranking",
+      "author": [
+        "Sho Fukada",
+        "Atsushi Keyaki",
+        "Yusuke Matsui"
+      ],
+      "abstract": "This paper describes our submission to TREC RAG 2025 from the University of Tokyo and Hitotsubashi University. Our approach integrates hybrid retrieval combining sparse retrievers (BM25 and SPLADE) with dense retrievers (BGE-small and Qwen3-Embedding 0.6B), Hypothetical Document Embeddings (HyDE) for query augmentation, and LLM-based reranking. A key contribution is our HyDE Vector Mix strategy, which creates a weighted combination of original query and hypothetical answer embeddings with a mixing ratio. Our four-method hybrid retrieval system achieved first place in the Retrieval task among 12 participating teams (46 runs), with nDCG@30 of 0.693, nDCG@100 of 0.613, and recall@100 of 0.257. We participated in all three tasks: Retrieval (R), Augmented Generation (AG), and RAG.",
+      "bibtex": "\n@inproceedings{UTokyo-trec2025-papers-proc-1,\ntitle={UTokyo-HitU at TREC 2025 RAG Track: HyDE-Enhanced Sparse-Dense Retrieval Fusion with LLM Reranking},\nauthor={Sho Fukada and Atsushi Keyaki and Yusuke Matsui},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "DUTH-trec2025-papers-proc-3": {
+      "file": "DUTH.rag.pdf",
+      "pid": "DUTH",
+      "key": "DUTH-trec2025-papers-proc-3",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DUTH.rag.pdf",
+      "title": "Justification Retrieval with LLMs, Retrieval-Augmented Generation, and Hybrid Labels",
+      "author": [
+        "Georgios Arampatzis",
+        "Vasileios Perifanis",
+        "Avi Arampatzis"
+      ],
+      "abstract": "This paper presents a hybrid justification labeling framework for retrieval-augmented generation (RAG), focusing exclusively on the Relevance Judgment (RJ) subtask of the TREC 2025 RAG Track. The proposed approach integrates open-weight large language models (LLMs) with traditional retrieval signals and confidence calibration mechanisms. Specifically, we combine deterministic pre-labeling using Qwen2.5-3B-Instruct and StableLM 2-1 6B-Chat with multi-stage confidence normalization and lexical-overlap heuristics. This design enables small open-weight models to approximate the reasoning behavior of larger proprietary systems while remaining transparent and fully reproducible. We describe the end-to-end pipeline used for both automatic and semi-manual relevance judgment runs, analyze their validation consistency, and examine the impact of calibration parameters on justification quality and coverage. Empirical results indicate that hybrid confidence blending improves mid-range justification reliability and reduces variance across topics. All runs were validated using the official evaluation infrastructure and correspond solely to submissions for the RAG Relevance Judgment task.",
+      "bibtex": "\n@inproceedings{DUTH-trec2025-papers-proc-3,\ntitle={Justification Retrieval with LLMs, Retrieval-Augmented Generation, and Hybrid Labels},\nauthor={Georgios Arampatzis and Vasileios Perifanis and Avi Arampatzis},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "WaterlooClarke-trec2025-papers-proc-1": {
+      "file": "WaterlooClarke.dragun.rag.pdf",
+      "pid": "WaterlooClarke",
+      "key": "WaterlooClarke-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WaterlooClarke.dragun.rag.pdf",
+      "title": "WaterlooClarke at TREC 2025",
+      "author": [
+        "Siqing Huo",
+        "Charles L. A. Clarke"
+      ],
+      "abstract": "Participating as the WaterlooClarke group, we focused on the RAG track; we also submitted runs for the DRAGUN Track. For the full retrieval augmented generation (RAG) task, we explored four pipelines: 1) Nuggetizer pipeline. 2) Generate an Answer and support with Retrieved Evidence (GARE). 3) Automatic Retrieval and Generation Plan. 4) Combined. 5) Automatically Selected Best Response. For the DRAGUN task, we explored one-shot prompting with feedback in the loop.",
+      "bibtex": "\n@inproceedings{WaterlooClarke-trec2025-papers-proc-1,\ntitle={WaterlooClarke at TREC 2025},\nauthor={Siqing Huo and Charles L. A. Clarke},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "overview": {
+    "conf-overview-proc": {
+      "file": "Overview.pdf",
+      "pid": "coordinators",
+      "key": "conf-overview-proc",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview.pdf",
+      "title": "The 34th Text REtrieval Conference",
+      "author": [
+        "Ian Soboroff",
+        "George Awad"
+      ],
+      "abstract": "TREC 2025 is the thirty-fourth edition of the Text REtrieval Conference (TREC). The main goal of TREC is to create the evaluation infrastructure required for large-scale testing of information retrieval (IR) technology. This includes research on best methods for evaluation as well as development of the evaluation materials themselves. \u201cRetrieval technology\u201d is broadly interpreted to include a variety of techniques that enable and/or facilitate access to information that is not specifically structured for machine use. The TREC 2025 meeting was held online on December 11\u201312, 2025.",
+      "bibtex": "\n@inproceedings{conf-overview-proc,\ntitle={The 34th Text REtrieval Conference},\nauthor={Ian Soboroff and George Awad},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "ikat": {
+    "usiir-trec2025-papers-proc-1": {
+      "file": "usiir.ikat.pdf",
+      "pid": "usiir",
+      "key": "usiir-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/usiir.ikat.pdf",
+      "title": "USIIR at TREC 2025 iKAT Track",
+      "author": [
+        "Lili Lu"
+      ],
+      "abstract": "This year\u2019s TREC iKAT track contains several tasks such as passage ranking, response generation and Personal Text Knowledge Base (PTKB) statement classification. We focus on response generation (only) task due to time and budget limitations. This task is to generate a response based on retrieved passages, given the additional context. We submitted two runs for this task mainly to explore the impact of user profiles on the generation quality of responses. In this short report, we describe the method that was used for generation and present the results.",
+      "bibtex": "\n@inproceedings{usiir-trec2025-papers-proc-1,\ntitle={USIIR at TREC 2025 iKAT Track},\nauthor={Lili Lu},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "grilllab-trec2025-papers-proc-1": {
+      "file": "grilllab.ikat.rag.pdf",
+      "pid": "grilllab",
+      "key": "grilllab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/grilllab.ikat.rag.pdf",
+      "title": "GRILL Lab at TREC 2025: Agentic Iterative Retrieval and Gap-Aware Refinement for TREC IKAT and TREC RAG",
+      "author": [
+        "Paul Owoicho",
+        "Jeff Dalton"
+      ],
+      "abstract": "This paper describes the GRILL Lab\u2019s participation in the TREC 2025 Interactive Knowledge Assistance Track (IKAT) and the Retrieval-Augmented Generation (RAG) track, covering four sub-tasks: IKAT Passage Ranking/Response Generation, IKAT Simulation, RAG Retrieval Only, and RAG Full. Our approach centres on a modular, agentic pipeline that pursues high recall through iterative feedback. The system proceeds in three stages: (1) initial candidate generation via BM25; (2) document expansion using Query-by-Document techniques; and (3) an LLM-driven gap analysis phase in which the model identifies informational gaps and formulates supplementary queries. A key architectural feature is a fine-tuned GPT-4.1 nano binary relevance filter, trained on TREC CAsT 2022 and IKAT 2023 relevance judgments, which prunes irrelevant documents between each stage to contain topic drift.",
+      "bibtex": "\n@inproceedings{grilllab-trec2025-papers-proc-1,\ntitle={GRILL Lab at TREC 2025: Agentic Iterative Retrieval and Gap-Aware Refinement for TREC IKAT and TREC RAG},\nauthor={Paul Owoicho and Jeff Dalton},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "guidance-trec2025-papers-proc-1": {
+      "file": "guidance.ikat.pdf",
+      "pid": "guidance",
+      "key": "guidance-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/guidance.ikat.pdf",
+      "title": "GUIDANCE@TREC iKAT 2025",
+      "author": [
+        "Ahmed Rayane Kebir",
+        "Victor Morand",
+        "Pierre-Antoine Lequeu",
+        "Zineddine Tighidet",
+        "Mitodru Niyogi",
+        "Jonah Turner",
+        "Rishu Kumar",
+        "Benjamin Piwowarski"
+      ],
+      "abstract": "The report describes the work conducted by several teams involved in the ANR GUIDANCE project for the iKAT evaluation campaign. The ANR GUIDANCE aims to advance research in General Purpose Dialogue-assisted Digital Information Access. This involves tackling challenges such as the design and adaptation of large language models (LLMs) for better information access, enhancing LLMs\u2019 generalization capabilities to new domains and languages, ensuring the truthfulness of outputs, and addressing the lack of open-access state-of-the-art models. The GUIDANCE project also seeks to unite the French Information Retrieval community and produce open-access resources for model evaluation and development. This report first details the retrieval module Section 2, then the generation methodology in Section 3. We finally describe the runs that were finally submitted in Section 4.",
+      "bibtex": "\n@inproceedings{guidance-trec2025-papers-proc-1,\ntitle={GUIDANCE@TREC iKAT 2025},\nauthor={Ahmed Rayane Kebir and Victor Morand and Pierre-Antoine Lequeu and Zineddine Tighidet and Mitodru Niyogi and Jonah Turner and Rishu Kumar and Benjamin Piwowarski},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-5": {
+      "file": "Overview_ikat.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-5",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_ikat.pdf",
+      "title": "TREC iKAT 2025: The Interactive Knowledge Assistance Track Overview",
+      "author": [
+        "Mohammad Aliannejadi",
+        "Simon Lupart",
+        "Marcel Gohsen",
+        "Zahra Abbasiantaeb",
+        "Nailia Mirzakhmedova",
+        "Johannes Kiesel",
+        "Jeffrey Dalton"
+      ],
+      "abstract": "Conversational information seeking has evolved rapidly in the last few years with the development of large language models (LLMs) providing the basis for interpreting and responding in a naturalistic manner to user requests. iKAT emphasizes the creation and research of conversational search agents that adapt responses based on the user\u2019s prior interactions and present context, maintaining a long-term memory of user-system interactions. This means that the same question might yield varied answers, contingent on the user\u2019s profile and preferences. The challenge lies in enabling conversational search agents (CSA) to incorporate personalized context to guide users through the relevant information effectively. iKAT\u2019s third year introduced an interactive conversation task, attracting seven teams and a total of 47 runs. Most of the runs leveraged LLMs in their pipelines, for single or multiple query rewriting, some also adopted agentic pipelines.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-5,\ntitle={TREC iKAT 2025: The Interactive Knowledge Assistance Track Overview},\nauthor={Mohammad Aliannejadi and Simon Lupart and Marcel Gohsen and Zahra Abbasiantaeb and Nailia Mirzakhmedova and Johannes Kiesel and Jeffrey Dalton},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "GenAIus-trec2025-papers-proc-5": {
+      "file": "GenAIus.ikat.pdf",
+      "pid": "GenAIus",
+      "key": "GenAIus-trec2025-papers-proc-5",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/GenAIus.ikat.pdf",
+      "title": "Evaluating Full Dialogue History vs. Summarized Context for Personalized Knowledge Assistance: Findings from the TREC 2025 iKAT Track",
+      "author": [
+        "Suveyda Yeniterzi",
+        "Reyyan Yeniterzi"
+      ],
+      "abstract": "We present GenAIus\u2019s participation in the TREC 2025 Interactive Knowledge Assistance Track (iKAT), focusing on personalized and context-aware response generation in both offline and interactive settings. We develop a multi-stage pipeline that integrates conversation summarization, Personal Textual Knowledge Base (PTKB) classification, query rewriting, passage retrieval, and grounded response generation. To study the impact of conversational context modeling, we compare two configurations: conditioning on the full dialogue history versus using an evolving conversation summary updated at each turn. Experimental results show that full-history conditioning yields slightly stronger performance in offline generation and dialogue-level interactive metrics, while summary-based conditioning achieves comparable overall results with improvements in engagement and contextual efficiency. Both approaches rank within the top tier of participating systems, demonstrating the robustness of our pipeline and the viability of structured conversational summarization as a scalable alternative to full-history conditioning.",
+      "bibtex": "\n@inproceedings{GenAIus-trec2025-papers-proc-5,\ntitle={Evaluating Full Dialogue History vs. Summarized Context for Personalized Knowledge Assistance: Findings from the TREC 2025 iKAT Track},\nauthor={Suveyda Yeniterzi and Reyyan Yeniterzi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "cfda-trec2025-papers-proc-1": {
+      "file": "cfdalab.ikat.pdf",
+      "pid": "cfdalab",
+      "key": "cfda-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/cfdalab.ikat.pdf",
+      "title": "CFDA & CLIP at TREC iKAT 2025: Enhancing Personalized Conversational Search via Query Reformulation and Rank Fusion",
+      "author": [
+        "Yu-Cheng Chang",
+        "Guan-Wei Yeo",
+        "Quah Eugene",
+        "Fan-Jie Shih",
+        "Yuan-Ching Kuo",
+        "Tsung-En Yu",
+        "Hung-Chun Hsu",
+        "Ming-Feng Tsai",
+        "Chuan-Ju Wang"
+      ],
+      "abstract": "The 2025 TREC Interactive Knowledge Assistance Track (iKAT) featured both interactive and offline submission tasks. The former requires systems to operate under real-time constraints, making robustness and efficiency as important as accuracy, while the latter enables controlled evaluation of passage ranking and response generation with pre-defined datasets. To address this, we explored query rewriting and retrieval fusion as core strategies. We built our pipelines around Best-of-N selection and Reciprocal Rank Fusion (RRF) strategies to handle different submission tasks. Results show that reranking and fusion improve robustness while revealing trade-offs between effectiveness and efficiency across both tasks.",
+      "bibtex": "\n@inproceedings{cfda-trec2025-papers-proc-1,\ntitle={CFDA \\& CLIP at TREC iKAT 2025: Enhancing Personalized Conversational Search via Query Reformulation and Rank Fusion},\nauthor={Yu-Cheng Chang and Guan-Wei Yeo and Quah Eugene and Fan-Jie Shih and Yuan-Ching Kuo and Tsung-En Yu and Hung-Chun Hsu and Ming-Feng Tsai and Chuan-Ju Wang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "uva-trec2025-papers-proc-1": {
+      "file": "uva.ikat.pdf",
+      "pid": "uva",
+      "key": "uva-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/uva.ikat.pdf",
+      "title": "UvA-IRLab at iKAT25: Exploring Learned Sparse Retrieval and Query Rewriting for Personalized Conversational QA",
+      "author": [
+        "Simon Lupart",
+        "Zahra Abbasiantaeb",
+        "Mohammad Aliannejadi"
+      ],
+      "abstract": "The TREC interactive Knowledge Assistant Track (iKAT) 2025 is the third edition of the iKAT shared task. It focuses on developing conversational assistants that can adapt their responses using personal user knowledge from a Personal Textual Knowledge Base (PTKB). This year\u2019s edition also introduces a new interactive task that evaluates systems using a user simulator. Since query rewriting is an effective way to handle conversational context, we study the use of Large Language Models (LLMs) as query rewriters. In our runs, we generate multiple query aspects using the MQ4CS framework and frontier LLMs (GPT-4.1), as well as open-source LLMs finetuned for the task (Llama-8B). We also strengthen the approach with SPLADE-based sparse retrieval and cross-encoder reranking. Finally, we also explore a rewrite-free technique, based on learned sparse retrieval (LSR) using the DiSCo model. Our results show that multi-aspect query generation improves performance when paired with strong retrieval and reranking models. They also suggest that LLM-based query rewriting can support better personalization in conversational search.",
+      "bibtex": "\n@inproceedings{uva-trec2025-papers-proc-1,\ntitle={UvA-IRLab at iKAT25: Exploring Learned Sparse Retrieval and Query Rewriting for Personalized Conversational QA},\nauthor={Simon Lupart and Zahra Abbasiantaeb and Mohammad Aliannejadi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "biogen": {
+    "GEHC-HTIC-trec2025-papers-proc-1": {
+      "file": "GEHC-HTIC.biogen.pdf",
+      "pid": "GEHC-HTIC",
+      "key": "GEHC-HTIC-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/GEHC-HTIC.biogen.pdf",
+      "title": "Contradiction-Aware Grounded QA System for TREC 2025 BioGen: Lexical Retrieval Trade-offs and Citation Attribution",
+      "author": [
+        "Soumya Ranjan Sahoo",
+        "Gagan N.",
+        "Sanand Sasidharan",
+        "Divya Bharti"
+      ],
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities in biomedical question-answering tasks, yet their tendency to generate plausible yet unverified claims poses significant risks in clinical contexts. To mitigate the clinical risks of LLM hallucinations, the TREC 2025 BioGen track mandates grounded answers that explicitly surface contradictory evidence (Task A) and the generation of narrative-driven, fully attributed responses (Task B). Addressing the critical absence of target ground truth, we present a proxy-based development framework utilizing the SciFact dataset to systematically optimize retrieval architectures. Our iterative evaluation revealed a \u201cSimplicity Paradox\u201d: complex adversarial dense retrieval strategies failed catastrophically on contradiction detection (MRR 0.023) due to Semantic Collapse, where negation signals were indistinguishable in vector space. Furthermore, we identified a distinct Retrieval Asymmetry: while filtering dense embeddings improved contradiction detection, it degraded support recall, compromising holistic reliability. We resolve this via a Decoupled Lexical Architecture utilizing a unified BM25 backbone to balance semantic support recall (0.810) with precise contradiction surfacing (0.750). This approach achieves the highest Weighted MRR (0.790) on the proxy benchmark while remaining the only computationally viable strategy for scaling to the 30-million-document PubMed corpus. For answer generation, we introduce Narrative-Aware Reranking and One-Shot In-Context Learning, which improved citation coverage from 50% (zero-shot) to 100%. Our official TREC evaluation results confirm these findings: our system ranks 2nd among all teams on Task A contradiction F1 and 3rd out of 50 runs on Task B citation coverage (98.77%), achieving zero citation contradict rate. Our work transforms LLMs from stochastic generators into honest evidence synthesizers, demonstrating that epistemic integrity in biomedical AI requires prioritizing lexical precision and architectural scalability over isolated metric optimization.",
+      "bibtex": "\n@inproceedings{GEHC-HTIC-trec2025-papers-proc-1,\ntitle={Contradiction-Aware Grounded QA System for TREC 2025 BioGen: Lexical Retrieval Trade-offs and Citation Attribution},\nauthor={Soumya Ranjan Sahoo and Gagan N. and Sanand Sasidharan and Divya Bharti},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "uniud-trec2025-papers-proc-1": {
+      "file": "uniud.biogen.pdf",
+      "pid": "uniud",
+      "key": "uniud-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/uniud.biogen.pdf",
+      "title": "TREC BioGen 2025: A Retrieval and NLI-Based Approach for Biomedical Evidence Grounding",
+      "author": [
+        "Riccardo Lunardi",
+        "Riccardo Zamolo",
+        "Maria Elena Zuliani",
+        "Stefano Mizzaro",
+        "Vincenzo Della Mea",
+        "Kevin Roitero"
+      ],
+      "abstract": "This technical report presents the system developed for the TREC 2025 Biomedical Generative Retrieval Track. Our approach integrates both sparse and dense retrieval, LLM-based reranking, and Natural Language Inference (NLI) to identify both supporting and contradicting evidence for grounded answer generation, evaluating the interplay between them. We submitted 14 runs, four for Task A and ten for Task B, aimed to analyze how different retrieval and grounding configurations impact the factuality and reliability of biomedical answer generation.",
+      "bibtex": "\n@inproceedings{uniud-trec2025-papers-proc-1,\ntitle={TREC BioGen 2025: A Retrieval and NLI-Based Approach for Biomedical Evidence Grounding},\nauthor={Riccardo Lunardi and Riccardo Zamolo and Maria Elena Zuliani and Stefano Mizzaro and Vincenzo Della Mea and Kevin Roitero},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UAmsterdam-trec2025-papers-proc-3": {
+      "file": "UAmsterdam.biogen.pdf",
+      "pid": "UAmsterdam",
+      "key": "UAmsterdam-trec2025-papers-proc-3",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UAmsterdam.biogen.pdf",
+      "title": "Generating Long-Form Answers to Biomedical Questions: Effectiveness and Efficiency",
+      "author": [
+        "Jan Bakker",
+        "Jaap Kamps"
+      ],
+      "abstract": "In this paper, we report on the University of Amsterdam\u2019s participation in the TREC 2025 BioGen Track (Gupta et al., 2025). The goal is to generate answers to biomedical questions that are grounded with appropriate citations. First, we investigated the zero-shot generalization of PISCO, an efficient open-domain question answering method, to this task. Second, we compared the use of small and large Llama models. Our findings reveal a trade-off between answer quality and generation time. Therefore, we emphasize the need for better approaches to combining LLM reliability with efficiency.",
+      "bibtex": "\n@inproceedings{UAmsterdam-trec2025-papers-proc-3,\ntitle={Generating Long-Form Answers to Biomedical Questions: Effectiveness and Efficiency},\nauthor={Jan Bakker and Jaap Kamps},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-4": {
+      "file": "Overview_biogen.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-4",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_biogen.pdf",
+      "title": "Overview of TREC 2025 Biomedical Generative Retrieval (BioGen) Track",
+      "author": [
+        "Deepak Gupta",
+        "Dina Demner-Fushman",
+        "William Hersh",
+        "Steven Bedrick",
+        "Kirk Roberts"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) have made significant progress across multiple biomedical tasks, including biomedical question answering, lay-language summarization of the biomedical literature, and clinical note summarization. These models have demonstrated strong capabilities in processing and synthesizing complex biomedical information and in generating fluent, human-like responses. Despite these advancements, hallucinations or confabulations remain key challenges when using LLMs in biomedical and other high-stakes domains. Inaccuracies may be particularly harmful in high-risk situations, such as medical question answering, making clinical decisions, or appraising biomedical research. Studies on evaluation of the LLMs abilities to ground generated statements in verifiable sources have shown that models perform significantly worse on lay-user generated questions, and often fail to reference relevant sources. This can be problematic when those seeking information seek evidence from studies to support LLM claims. Unsupported statements are a major barrier to using LLMs in any applications that may affect health. Methods for grounding generated statements in reliable sources, along with practical evaluation approaches, are needed to overcome this barrier. To this end, in our pilot task at TREC 2024, we introduced reference attribution to mitigate the generation of false statements by LLMs answering biomedical questions. We proposed continuing this track with an additional task: grounding the answer in the BioGen track at TREC 2025. The goal of the TREC 2025 BioGen task will be to cite references to support the text of the sentences and the overall answer from LLM output for each topic.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-4,\ntitle={Overview of TREC 2025 Biomedical Generative Retrieval (BioGen) Track},\nauthor={Deepak Gupta and Dina Demner-Fushman and William Hersh and Steven Bedrick and Kirk Roberts},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "CLaC-trec2025-papers-proc-1": {
+      "file": "CLaC.biogen.pdf",
+      "pid": "CLaC",
+      "key": "CLaC-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/CLaC.biogen.pdf",
+      "title": "Multi-System Biomedical QA with Post-Hoc Sentence Attribution for TREC BioGen",
+      "author": [
+        "Harikrishnan Gurushankar Saisudha",
+        "Sabine Bergler"
+      ],
+      "abstract": "This paper presents six systems developed for the TREC 2024 Biomedical Reference Attribution task, covering both Task A (grounding answers) and Task B (reference attribution). For Task A, two LLM-based citation attribution systems were designed to identify supporting and contradicting evidence from PubMed, using a combination of sparse retrieval, dense reranking, and optional NLI-based contradiction filtering. For Task B, four systems were developed: two SimpleQA pipelines emphasizing lightweight, narrative-aligned answer generation, and two MedHopQA-based pipelines adapted from a multi-hop biomedical QA framework. Across systems, we evaluate the impact of retrieval strategies, question decomposition, and reranking on evidence selection and answer quality. Our analysis highlights key challenges in grounding citations, particularly for generic statements and contradiction detection, and identifies opportunities to improve LLM-based attribution through refined retrieval strategies and specialized fine-tuning. Together, these systems provide a comprehensive exploration of reference attribution in biomedical QA and illustrate the trade-offs between retrieval coverage, narrative alignment, and attribution accuracy.",
+      "bibtex": "\n@inproceedings{CLaC-trec2025-papers-proc-1,\ntitle={Multi-System Biomedical QA with Post-Hoc Sentence Attribution for TREC BioGen},\nauthor={Harikrishnan Gurushankar Saisudha and Sabine Bergler},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "CLaC_Lab-trec2025-papers-proc-1": {
+      "file": "CLaC Lab.biogen.pdf",
+      "pid": "CLaC Lab",
+      "key": "CLaC_Lab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/CLaC Lab.biogen.pdf",
+      "title": "Modular Sparse and Dense Retrieval for Evidence-Constrained Biomedical Question Answering",
+      "author": [
+        "Ganesh Chandrasekar",
+        "Benjamin Lofo Follo",
+        "Aleksandr Vinokhodov",
+        "Sabine Bergler"
+      ],
+      "abstract": "We describe a submission to TREC BioGen Task B, which generates short answers grounded in PubMed and cited with PMIDs. Our approach is modular: a sparse pipeline (BM25 with cross-encoder reranking) and a dense pipeline (MedCPT bi-encoder with cross-encoder) are both coupled with evidence-constrained generation that preserves PMIDs end to end. Each pipeline runs under two retrieval budgets (narrow and wide) using a shared query set formed by the original question plus three reformulations, yielding five runs in total including a baseline. We outline design choices for reformulation, reranking, evidence selection, and citation control, and we report official results for answer quality and citation metrics.",
+      "bibtex": "\n@inproceedings{CLaC_Lab-trec2025-papers-proc-1,\ntitle={Modular Sparse and Dense Retrieval for Evidence-Constrained Biomedical Question Answering},\nauthor={Ganesh Chandrasekar and Benjamin Lofo Follo and Aleksandr Vinokhodov and Sabine Bergler},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "SIB-trec2025-papers-proc-1": {
+      "file": "SIB.biogen.pdf",
+      "pid": "SIB",
+      "key": "SIB-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/SIB.biogen.pdf",
+      "title": "SIB Text-Mining group at TREC BioGen 2025",
+      "author": [
+        "Luc Mottin",
+        "Ana\u00efs Mottaz",
+        "Alexandre Flament",
+        "Julien Knafou",
+        "Patrick Ruch"
+      ],
+      "abstract": "In the 2025 TREC Biomedical Generative Retrieval (BioGen) Track, we evaluated approaches for producing evidence-grounded biomedical answers across two tasks: sentence-level grounding (Task A) and citation-attributed answer generation (Task B). Our pipelines combined specialized retrieval components with both open-source and instruction-tuned large language models (LLMs), integrating sparse and dense retrieval, re-ranking, and, in later runs, LLM-based claim decomposition, splitting complex claims into positive and negative subclaims for more precise evidence evaluation. Retrieved evidence was used to guide models such as Qwen2.5-7B-Instruct and Meta-Llama-3-8B in classifying supporting and contradicting references, with PMIDs selected using round-robin strategies to balance subclaim coverage. For Task B, this approach was extended to produce complete citation-grounded biomedical summaries. Across all runs, we aimed at evaluating the impact of hybrid retrieval, model adaptation, and structured prompting on factual grounding, interpretability, and traceability of LLM outputs.",
+      "bibtex": "\n@inproceedings{SIB-trec2025-papers-proc-1,\ntitle={SIB Text-Mining group at TREC BioGen 2025},\nauthor={Luc Mottin and Ana\u00efs Mottaz and Alexandre Flament and Julien Knafou and Patrick Ruch},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "dal-trec2025-papers-proc-1": {
+      "file": "dal.biogen.pdf",
+      "pid": "dal",
+      "key": "dal-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/dal.biogen.pdf",
+      "title": "Dal@TREC25: Improving Biomedical QA with Adaptive Retrieval and Multi-Stage RAG",
+      "author": [
+        "Jitansh Arora",
+        "Aman Jaiswal",
+        "Dr. Juan Ramirez-Orta",
+        "Dr. Evangelos Milios"
+      ],
+      "abstract": "This paper presents the design and implementation of Retrieval-Augmented Generation (RAG) pipelines developed for the TREC BioGen 2025 Challenge by the Dalhousie team, which focuses on grounding and attribution in Biomedical Question Answering. Our approach integrates Hybrid Retrieval, Re-Ranking, and Large Language Model (LLM) reasoning to improve Factual Accuracy and Citation Fidelity. For Task A (Grounding Answer), we introduce a pipeline that reformulates questions and answer sentences into supportive and contradictory queries, retrieves relevant PubMed articles, and classifies their stance using LLM-based reasoning. For Task B (Reference Attribution), we extend this framework to generate concise, evidence-grounded biomedical answers through a combination of Retrieval\u2013Generation and Generate\u2013then\u2013Retrieve architectures. Multiple prompting strategies and validation mechanisms were explored to balance retrieval coverage, precision, and logical consistency. The proposed systems emphasize modularity, reproducibility, and adaptability to evolving biomedical corpora, providing a robust foundation for advancing trustworthy, citation-grounded question answering in the biomedical domain.",
+      "bibtex": "\n@inproceedings{dal-trec2025-papers-proc-1,\ntitle={Dal@TREC25: Improving Biomedical QA with Adaptive Retrieval and Multi-Stage RAG},\nauthor={Jitansh Arora and Aman Jaiswal and Dr. Juan Ramirez-Orta and Dr. Evangelos Milios},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "vqa": {
+    "kslab-trec2025-papers-proc-1": {
+      "file": "kslab.vqa.pdf",
+      "pid": "kslab",
+      "key": "kslab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/kslab.vqa.pdf",
+      "title": "Nagaoka University of Technology at TREC 2025 Video Question Answering",
+      "author": [
+        "Isabel Gonzalez",
+        "Shungo Kubosaka",
+        "Takashi Yukawa"
+      ],
+      "abstract": "This paper details our approach to two tasks in Video Question Answering (VQA) for TREC 2025 challenge, using VideoLLaMA3-2B as the base model. For both the Answer Generation (AG) task and Multiple Choice (MC) task, the primary training data was the dataset provided by TREC, which was used to finetune the model using LoRA. For the AG task, the approach we used was a methodology to generate diverse answers using sampling and ranked them using the model's average log-probability, which proved effective with a NDCG_BERT score of 0.993. Our generated answers were found to be semantically similar (BERT score: 0.893) but lexically different (METEOR: 0.226). We also identified a potential bias in confidence-based ranking that favors shorter answers. For the MC task, our approach was a two-stage process where the model first generates a \"ground truth\" answer via greedy decoding, which is then used by a Sentence-Transformer to rank the given options based on cosine similarity. This approach achieved a Top1 Accuracy of 0.499 and a Mean Reciprocal Rank (MRR) of 0.686. The system's effectiveness depended on both the accuracy of the \"ground truth\" generation and the Sentence-Transformer's similarity measurement. We learned this \"generate-then-compare\" strategy is viable, but its main limitation is error propagation from the first step. This paper outlines these methods, our experimental findings, and their limitations.",
+      "bibtex": "\n@inproceedings{kslab-trec2025-papers-proc-1,\ntitle={Nagaoka University of Technology at TREC 2025 Video Question Answering},\nauthor={Isabel Gonzalez and Shungo Kubosaka and Takashi Yukawa},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "WHU-NERCMS-trec2025-papers-proc-1": {
+      "file": "WHU-NERCMS.avs.vqa.pdf",
+      "pid": "WHU-NERCMS",
+      "key": "WHU-NERCMS-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WHU-NERCMS.avs.vqa.pdf",
+      "title": "WHU-NERCMS AT TRECVID2025: AD-HOC VEDIO SEARCH(AVS) AND VIDEO QUESTION ANSWER(VQA) TASK",
+      "author": [
+        "Fangyun Duan",
+        "Haixiang Ni",
+        "Xiusong Wang",
+        "Chao Liang"
+      ],
+      "abstract": "The WHU-NERCMS team participated in the Ad-hoc Vedio Search (AVS) and Video Question Answer(VQA) tasks at TRECVID 2025. For AVS task, we continued to use multiple visual semantic embedding methods, combined with ranking aggregation techniques to integrate different models and their outputs to generate the final ranked video shot list. For VQA task, we propose to use the VLM model to generate answer that serve as baseline answer. The answer is then embedded in the same vector space with the four options, and then compute the similarity of these vectors to sort the results.",
+      "bibtex": "\n@inproceedings{WHU-NERCMS-trec2025-papers-proc-1,\ntitle={WHU-NERCMS AT TRECVID2025: AD-HOC VEDIO SEARCH(AVS) AND VIDEO QUESTION ANSWER(VQA) TASK},\nauthor={Fangyun Duan and Haixiang Ni and Xiusong Wang and Chao Liang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "NII_UIT-trec2025-papers-proc-2": {
+      "file": "NII_UIT.vqa.pdf",
+      "pid": "NII_UIT",
+      "key": "NII_UIT-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/NII_UIT.vqa.pdf",
+      "title": "Spatio-Temporal Input Densification for Efficient and Robust Open-Domain Video Question Answering",
+      "author": [
+        "Bao Tran",
+        "Thuyen Tran Doan",
+        "Tien Do",
+        "Tien-Dung Mai",
+        "Thanh Duc Ngo",
+        "Duy-Dinh Le",
+        "Shin\u2019ichi Satoh"
+      ],
+      "abstract": "Video Question Answering (VQA) requires systems to jointly reason over visual, auditory, and linguistic cues, and remains challenging due to complex temporal dependencies and the diverse, open-ended nature of real-world queries. Recent approaches often depend on supervised finetuning of large vision-language models, which yields strong in-distribution performance but comes with substantial data and computational demands. Furthermore, finetuned systems can struggle with temporal reasoning, small-object recognition, and effective use of audio information, limiting their robustness in open-domain benchmarks such as TRECVID. In this work, we introduce a VQA framework that enhances existing multimodal models without task-specific finetuning. Its core component is a spatio-temporal input densification strategy that reorganizes video evidence using dense frame sampling and spatial tiling, enabling finer visual understanding and more reliable temporal inference. The framework also incorporates lightweight modules for textualized audio integration, question type\u2013aware prompting, and output normalization, contributing to improved robustness and answer consistency. Despite requiring no task-specific finetuning, the proposed system achieves strong results on the TRECVID 2025 VQA test set. Our Multiple Choice submission attains a Top-1 Accuracy of 0.774 and an MRR of 0.859, ranking as the top-performing run. For Answer Generation, the system reaches METEOR 0.173, BERTScore 0.887, STS 0.270, and NDCGBERTScore 0.996, placing it among the highest-ranked submissions. These results demonstrate the effectiveness of inference-time input densification as a scalable alternative to supervised finetuning.",
+      "bibtex": "\n@inproceedings{NII_UIT-trec2025-papers-proc-2,\ntitle={Spatio-Temporal Input Densification for Efficient and Robust Open-Domain Video Question Answering},\nauthor={Bao Tran and Thuyen Tran Doan and Tien Do and Tien-Dung Mai and Thanh Duc Ngo and Duy-Dinh Le and Shin\u2019ichi Satoh},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "HLTCOE-trec2025-papers-proc-3": {
+      "file": "HLTCOE.vqa.pdf",
+      "pid": "HLTCOE",
+      "key": "HLTCOE-trec2025-papers-proc-3",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/HLTCOE.vqa.pdf",
+      "title": "HLTCOE Evaluation Team at TREC 2025: VQA Track",
+      "author": [
+        "Dengjia Zhang",
+        "Charles Weng",
+        "Katherine Guerrerio",
+        "Yi Lu",
+        "Kenton Murray",
+        "Alexander Martin",
+        "Reno Kriz",
+        "Benjamin Van Durme"
+      ],
+      "abstract": "The HLTCOE Evaluation team participated in TREC VQA\u2019s Answer Generation (AG) task, for which we developed a listwise learning framework that aims to improve semantic precision and ranking consistency in answer generation. Given a video\u2013question pair, a base multimodal model first generates multiple candidate answers, which are then reranked using a model trained with a novel Masked Pointer Cross-Entropy Loss with Rank Weights. This objective integrates pointer-based candidate selection, rank-dependent weighting, and masked cross-entropy under vocabulary restriction, enabling stable and interpretable listwise optimization. By bridging generative modeling with discriminative ranking, our method produces coherent, fine-grained answer lists. Experiments reveal consistent gains in accuracy and ranking stability, especially for questions requiring temporal reasoning and semantic disambiguation.",
+      "bibtex": "\n@inproceedings{HLTCOE-trec2025-papers-proc-3,\ntitle={HLTCOE Evaluation Team at TREC 2025: VQA Track},\nauthor={Dengjia Zhang and Charles Weng and Katherine Guerrerio and Yi Lu and Kenton Murray and Alexander Martin and Reno Kriz and Benjamin Van Durme},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-1": {
+      "file": "Overview_vqa.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_vqa.pdf",
+      "title": "Video Question Answering (VQA) 2025 Track",
+      "author": [
+        "George Awad",
+        "Sanjay Purushotham",
+        "Afzal Godil"
+      ],
+      "abstract": "Recent advancements in large multimodal models have significantly improved AI\u2019s ability to process and understand complex data across multiple modalities, including text, images, and video. However, true comprehension of video content remains a formidable challenge, which requires AI systems to integrate visual, auditory, and temporal information to answer questions in a meaningful way. The Video Question Answering (VQA) Challenge aims to rigorously assess the capabilities of state-of-the-art multimodal models in understanding and reasoning about video content. Participants developed and tested models that answer a diverse set of video segments-based questions covering various levels of complexity, from factual retrieval to complex reasoning. The challenge track serves as a critical evaluation framework to measure progress in video understanding, helping identify strengths and weaknesses in current multimodal AI architectures. By fostering innovation in multimodal learning, this track contributes to advancing AI\u2019s ability to process dynamic visual narratives, enabling more reliable and human-like interaction with video-based information. The track completed its first pilot year, which included two subtasks: Answer Generation Task and Multiple Choice Task. Based on lessons learned and participant feedback, we plan to run the track again in 2026.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-1,\ntitle={Video Question Answering (VQA) 2025 Track},\nauthor={George Awad and Sanjay Purushotham and Afzal Godil},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "CERTH-ITI-trec2025-papers-proc-1": {
+      "file": "CERTH-ITI.avs.vqa.pdf",
+      "pid": "CERTH-ITI",
+      "key": "CERTH-ITI-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/CERTH-ITI.avs.vqa.pdf",
+      "title": "MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025",
+      "author": [
+        "Andreas Goulas",
+        "Damianos Galanopoulos",
+        "Ioannis Patras",
+        "Vasileios Mezaris"
+      ],
+      "abstract": "This paper presents the overview of the runs related to the Ad-hoc Video Search (AVS) and Video Question Answering (VQA) tracks of TRECVID 2025 on behalf of the CERTH-ITI team. For the AVS track, we introduce a two-stage framework built on foundation models. In the first stage, multiple vision\u2013language models (VLMs) encode both the input query, augmented through LLM-generated rephrasings, and the candidate video shots, producing weighted similarity scores for initial retrieval. In the second stage, we utilize a Multimodal-LLM(MLLM)-based reranking module that evaluates the semantic alignment between each shot among the top-N highest-ranked ones and the original query, generating updated relevance scores for reordering these shots. This MLLM-driven reranking significantly improves contextual matching and produces more accurate final rankings without requiring any model training. Regarding the VQA track, we fine-tune an audio-visual MLLM model on the provided TRECVID training dataset and we implement an inference-time scaling technique to enhance the multimodal understanding capabilities of the MLLM. For the open-ended Answer Generation (AG) task, we aggregate multiple model responses per question via a majority vote. The responses are generated with greedy sampling from different random frame subsets of the video and they are ranked based on the number of votes. For the Multiple-Choice (MC) task, instead of voting, we use mean pooling on the logits assigned by the fine-tuned model to each candidate response. Through the combination of fine-tuning and frame subset ensembling we achieve the highest score across 3 metrics in the VQA AG task and the second highest in the VQA MC task.",
+      "bibtex": "\n@inproceedings{CERTH-ITI-trec2025-papers-proc-1,\ntitle={MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025},\nauthor={Andreas Goulas and Damianos Galanopoulos and Ioannis Patras and Vasileios Mezaris},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "dragun": {
+    "coordinators-trec2025-papers-proc-6": {
+      "file": "Overview_dragun.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-6",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_dragun.pdf",
+      "title": "Overview of the TREC 2025 DRAGUN Track: Detection, Retrieval, and Augmented Generation for Understanding News",
+      "author": [
+        "Dake Zhang",
+        "Mark D. Smucker",
+        "Charles L. A. Clarke"
+      ],
+      "abstract": "Many internet users struggle to assess whether online information is trustworthy, a critical skill in today\u2019s digital environment where accurate content coexists with false or misleading material. As the successor to the previous TREC 2024 Lateral Reading Track, the TREC 2025 DRAGUN (Detection, Retrieval, and Augmented Generation for Understanding News) Track aims to advance research on supporting readers in assessing the trustworthiness of online news by providing reader-oriented, well-attributed reports. The track had two tasks: (1) Question Generation, which asked participants to propose critical, ranked questions a reader might investigate for a given article; and (2) Report Generation, which asked participants to produce a short (up to 250 words) background report grounded in the MS MARCO V2.1 Segmented Corpus. Using assessor-built rubrics with importance-weighted questions and short answers, we evaluated question coverage and report support/contradiction. We release topics, rubrics, annotations, runs, and evaluation results to support research on developing systems to help people assess the trustworthiness of news.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-6,\ntitle={Overview of the TREC 2025 DRAGUN Track: Detection, Retrieval, and Augmented Generation for Understanding News},\nauthor={Dake Zhang and Mark D. Smucker and Charles L. A. Clarke},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UWaterlooMDS-trec2025-papers-proc-1": {
+      "file": "UWaterlooMDS.dragun.pdf",
+      "pid": "UWaterlooMDS",
+      "key": "UWaterlooMDS-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UWaterlooMDS.dragun.pdf",
+      "title": "An Iterative Multi-agent RAG System for the TREC 2025 DRAGUN Track",
+      "author": [
+        "Dake Zhang"
+      ],
+      "abstract": "The main goal of the TREC 2025 DRAGUN Track is to advance research on helping people assess the trustworthiness of online news articles via two tasks: question generation (producing critical questions that readers should consider when evaluating a news article\u2019s trustworthiness) and report generation (creating well-sourced reports that provide readers with useful background and context for more informed trustworthiness evaluation). In this paper, we describe our organizer baselines for both tasks, including a starter kit made available to participants at the track\u2019s launch. This multi-agent system uses an iterative retrieval-augmented generation pipeline consisting of a query generator, segment retriever, information evaluator, question generator, and report generator. The system is available at: https://github.com/trec-dragun/2025-starter-kit.",
+      "bibtex": "\n@inproceedings{UWaterlooMDS-trec2025-papers-proc-1,\ntitle={An Iterative Multi-agent RAG System for the TREC 2025 DRAGUN Track},\nauthor={Dake Zhang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "TREMA-UNH-trec2025-papers-proc-1": {
+      "file": "TREMA-UNH.dragun.pdf",
+      "pid": "TREMA-UNH",
+      "key": "TREMA-UNH-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/TREMA-UNH.dragun.pdf",
+      "title": "TREMA-UNH at TREC 2025 DRAGUN Track: Iterative Multi-Agent Pipeline for News Verification via Adversarial Credibility Analysis with Local LLMs",
+      "author": [
+        "Naghmeh Farzi",
+        "Laura Dietz"
+      ],
+      "abstract": "This notebook describes our submission to the TREC 2025 DRAGUN (Detection, Retrieval, and Augmented Generation for Understanding News) Track. We adapt the official starter kit to use local large language models via Ollama, implement an adversarial module that produces both balanced and aggressive critiques of news articles, highlighting potential weaknesses, unsupported claims, contradictions, and source biases to inform and guide subsequent query generation and evidence retrieval. Our system generates investigative questions (Task 1) and, in consequence, a report (Task 2) through an iterative retrieval-augmented generation approach.",
+      "bibtex": "\n@inproceedings{TREMA-UNH-trec2025-papers-proc-1,\ntitle={TREMA-UNH at TREC 2025 DRAGUN Track: Iterative Multi-Agent Pipeline for News Verification via Adversarial Credibility Analysis with Local LLMs},\nauthor={Naghmeh Farzi and Laura Dietz},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "HLTCOE-trec2025-papers-proc-2": {
+      "file": "HLTCOE.dragun.rag.ragtime.pdf",
+      "pid": "HLTCOE",
+      "key": "HLTCOE-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/HLTCOE.dragun.rag.ragtime.pdf",
+      "title": "HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen",
+      "author": [
+        "Laura Dietz",
+        "Bryan Li",
+        "James Mayfield",
+        "Dawn Lawrie",
+        "Eugene Yang",
+        "William Walden"
+      ],
+      "abstract": "The HLTCOE Evaluation team participated in several tracks focused on Retrieval-Augmented Generation (RAG), including RAG, RAGTIME, DRAGUN, and BioGen. Drawing inspiration from recent work on nugget-based evaluations, we introduce the Crucible system, which scrambles the traditional retrieval \u2192 generation \u2192 evaluation workflow of a RAG task by automatically curating a set of high-quality question-answer pairs (nuggets) from retrieved documents and then conditioning generation on this set. This not only enables us to study how effectively we can recover the set of gold nuggets for each request but additionally how nugget set quality impacts final performance.",
+      "bibtex": "\n@inproceedings{HLTCOE-trec2025-papers-proc-2,\ntitle={HLTCOE Evaluation Team at TREC 2025: RAG, RAGTIME, DRAGUN, and BioGen},\nauthor={Laura Dietz and Bryan Li and James Mayfield and Dawn Lawrie and Eugene Yang and William Walden},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "SCIAI-trec2025-papers-proc-2": {
+      "file": "SCIAI.dragun.pdf",
+      "pid": "SCIAI",
+      "key": "SCIAI-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/SCIAI.dragun.pdf",
+      "title": "Intelligent News Comprehension through Query Expansion and LLM-Augmented Generation",
+      "author": [
+        "Jack Cheverton",
+        "Oliwia Majtyka",
+        "Ting Liu"
+      ],
+      "abstract": "This paper discusses our work and participation in the Text Retrieval Conference (TREC) Detection, Retrieval, and Augmented Generation for Understanding News (DRAGUN) track of 2025. In our current digital landscape, it can be difficult to determine the accuracy of what we see online. This is especially true with the rise in fake news. The DRAGUN track challenges participants to develop a system that analyzes an article and generates a list of questions a thoughtful reader should ask if they are trying to determine trustworthiness, as well as generate a report that answers many of these questions. This paper discusses our team\u2019s use of query expansion techniques and Large Language Models to approach this task.",
+      "bibtex": "\n@inproceedings{SCIAI-trec2025-papers-proc-2,\ntitle={Intelligent News Comprehension through Query Expansion and LLM-Augmented Generation},\nauthor={Jack Cheverton and Oliwia Majtyka and Ting Liu},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UR_trecking-trec2025-papers-proc-1": {
+      "file": "UR_trecking.dragun.pdf",
+      "pid": "UR_trecking",
+      "key": "UR_trecking-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UR_trecking.dragun.pdf",
+      "title": "From Questions to Trust Reports: A LLM-IR Framework for the TREC 2025 DRAGUN Track",
+      "author": [
+        "Ignacy Alwasiak",
+        "Kene Nnolim",
+        "Jaclyn Thi",
+        "Samy Ateia",
+        "Markus Bink",
+        "Gregor Donabauer",
+        "David Elsweiler",
+        "Udo Kruschwitz"
+      ],
+      "abstract": "The DRAGUN Track at TREC 2025 targets the growing need for effective support tools that help users evaluate the trustworthiness of online news. We describe the UR_Trecking system submitted for both Task 1 (critical question generation) and Task 2 (retrieval-augmented trustworthiness reporting). Our approach combines LLM-based question generation with semantic filtering, diversity enforcement using clustering, and several query expansion strategies (including reasoning-based Chain-of-Thought expansion) to retrieve relevant evidence from the MS MARCO V2.1 segmented corpus. Retrieved documents are re-ranked using a monoT5 model and filtered using an LLM relevance judge together with a domain-level trustworthiness dataset. For Task 2, selected evidence is synthesized by an LLM into concise trustworthiness reports with citations. Results from the official evaluation indicate that Chain-of-Thought query expansion and re-ranking substantially improve both relevance and domain trust compared to baseline retrieval, while question-generation performance shows moderate quality with room for improvement. We conclude by outlining key challenges encountered and suggesting directions for enhancing robustness and trustworthiness assessment in future iterations of the system.",
+      "bibtex": "\n@inproceedings{UR_trecking-trec2025-papers-proc-1,\ntitle={From Questions to Trust Reports: A LLM-IR Framework for the TREC 2025 DRAGUN Track},\nauthor={Ignacy Alwasiak and Kene Nnolim and Jaclyn Thi and Samy Ateia and Markus Bink and Gregor Donabauer and David Elsweiler and Udo Kruschwitz},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "CUET-trec2025-papers-proc-1": {
+      "file": "CUET.dragun.pdf",
+      "pid": "CUET",
+      "key": "CUET-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/CUET.dragun.pdf",
+      "title": "A LangChain-Based Framework for Investigative Question Generation Using Large Language Models",
+      "author": [
+        "Adnan Faisal",
+        "Shiti Chowdhury"
+      ],
+      "abstract": "The increasing prevalence of online misinformation has amplified the demand for automated approaches that assist readers in assessing the credibility of news articles. The TREC 2025 DRAGUN (Detection, Retrieval and Augmented Generation for Understanding News) Track addresses this need through its Question Generation task, which requires systems to formulate ranked investigative questions that support reader-oriented credibility assessment. This study presents a LangChain-based pipeline for generating focused and investigative questions from news articles in the MS MARCO V2.1 segmented corpus. The proposed framework combines structured prompt design, controlled decoding and semantic reranking to improve question relevance, coherence and interpretability. We have evaluated several experimental configurations covering Qwen-based, Mistral-based and reasoning-oriented large language models using the rectified DRAGUN evaluation protocol, where compound questions are removed prior to scoring. Our experimental results indicate that reasoning-aligned models exhibit stronger and more consistent performance under strict evaluation constraints, with the CUET-QwQ-32B configuration achieving the highest average score among our submissions. At the same time, Qwen-14B variants demonstrate stable and competitive performance across diverse topics, showing substantial agreement with assessor-defined evaluation rubrics. Overall, our findings demonstrate that a structured and modular question-generation pipeline can effectively translate large language model reasoning into practical support for reader-centric news trustworthiness assessment, while also providing insights for extending such systems toward multi-source report generation.",
+      "bibtex": "\n@inproceedings{CUET-trec2025-papers-proc-1,\ntitle={A LangChain-Based Framework for Investigative Question Generation Using Large Language Models},\nauthor={Adnan Faisal and Shiti Chowdhury},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "DUTH-trec2025-papers-proc-1": {
+      "file": "DUTH.dragun.pdf",
+      "pid": "DUTH",
+      "key": "DUTH-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DUTH.dragun.pdf",
+      "title": "LLM-Based Question Generation and Retrieval-Augmented Reporting for News Credibility",
+      "author": [
+        "Georgios Arampatzis",
+        "Ioannis Maslaris",
+        "Avi Arampatzis"
+      ],
+      "abstract": "This paper presents the participation of the DUTH team in both tasks of the TREC 2025 DRAGUN (Detection, Retrieval, and Augmented Generation for Understanding News) Track. The track addresses the challenge of misinformation and biased narratives in digital news through two complementary tasks: Question Generation (Task 1) and Report Generation (Task 2). Task 1 focuses on generating investigative questions that assist readers in assessing news credibility, while Task 2 evaluates systems\u2019 ability to retrieve evidence and generate grounded, well-attributed reports. Our approach employs recent open-weight, instruction-tuned large language models (LLMs), including Qwen2.5, Yi-1.5, and Mistral-7B, combined with prompt engineering, semantic filtering, and retrieval-grounded generation pipelines. All systems were implemented locally using the transformers and accelerate libraries, without external fine-tuning or API access, ensuring full reproducibility and controlled model comparison. Experimental results show that mid-sized instruction-tuned models, most notably Mistral-7B-Instruct, achieve the strongest rubric coverage among the DUTH submissions in the Question Generation task. In the Report Generation task, all evaluated systems exhibit very low contradiction rates, indicating robust factual grounding, but achieve limited rubric coverage under strict retrieval and attribution constraints. Overall, these findings suggest that prompt design, question specificity, and retrieval quality play a more decisive role than raw model scale in supporting explainable and evidence-based news trustworthiness assessment.",
+      "bibtex": "\n@inproceedings{DUTH-trec2025-papers-proc-1,\ntitle={LLM-Based Question Generation and Retrieval-Augmented Reporting for News Credibility},\nauthor={Georgios Arampatzis and Ioannis Maslaris and Avi Arampatzis},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "WaterlooClarke-trec2025-papers-proc-1": {
+      "file": "WaterlooClarke.dragun.rag.pdf",
+      "pid": "WaterlooClarke",
+      "key": "WaterlooClarke-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WaterlooClarke.dragun.rag.pdf",
+      "title": "WaterlooClarke at TREC 2025",
+      "author": [
+        "Siqing Huo",
+        "Charles L. A. Clarke"
+      ],
+      "abstract": "Participating as the WaterlooClarke group, we focused on the RAG track; we also submitted runs for the DRAGUN Track. For the full retrieval augmented generation (RAG) task, we explored four pipelines: 1) Nuggetizer pipeline. 2) Generate an Answer and support with Retrieved Evidence (GARE). 3) Automatic Retrieval and Generation Plan. 4) Combined. 5) Automatically Selected Best Response. For the DRAGUN task, we explored one-shot prompting with feedback in the loop.",
+      "bibtex": "\n@inproceedings{WaterlooClarke-trec2025-papers-proc-1,\ntitle={WaterlooClarke at TREC 2025},\nauthor={Siqing Huo and Charles L. A. Clarke},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "avs": {
+    "WHU-NERCMS-trec2025-papers-proc-1": {
+      "file": "WHU-NERCMS.avs.vqa.pdf",
+      "pid": "WHU-NERCMS",
+      "key": "WHU-NERCMS-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/WHU-NERCMS.avs.vqa.pdf",
+      "title": "WHU-NERCMS AT TRECVID2025: AD-HOC VEDIO SEARCH(AVS) AND VIDEO QUESTION ANSWER(VQA) TASK",
+      "author": [
+        "Fangyun Duan",
+        "Haixiang Ni",
+        "Xiusong Wang",
+        "Chao Liang"
+      ],
+      "abstract": "The WHU-NERCMS team participated in the Ad-hoc Vedio Search (AVS) and Video Question Answer(VQA) tasks at TRECVID 2025. For AVS task, we continued to use multiple visual semantic embedding methods, combined with ranking aggregation techniques to integrate different models and their outputs to generate the final ranked video shot list. For VQA task, we propose to use the VLM model to generate answer that serve as baseline answer. The answer is then embedded in the same vector space with the four options, and then compute the similarity of these vectors to sort the results.",
+      "bibtex": "\n@inproceedings{WHU-NERCMS-trec2025-papers-proc-1,\ntitle={WHU-NERCMS AT TRECVID2025: AD-HOC VEDIO SEARCH(AVS) AND VIDEO QUESTION ANSWER(VQA) TASK},\nauthor={Fangyun Duan and Haixiang Ni and Xiusong Wang and Chao Liang},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "NII_UIT-trec2025-papers-proc-1": {
+      "file": "NII_UIT.avs.pdf",
+      "pid": "NII_UIT",
+      "key": "NII_UIT-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/NII_UIT.avs.pdf",
+      "title": "Exploiting Temporal and Semantic Diversity: A Multi-Stage Retrieval\u2013Reranking Pipeline for AVS 2025",
+      "author": [
+        "Thuyen Tran Doan",
+        "Bao Tran",
+        "Tien Do",
+        "Tien-Dung Mai",
+        "Thanh Duc Ngo",
+        "Duy-Dinh Le",
+        "Shin'ichi Satoh"
+      ],
+      "abstract": "With the explosive growth in video content and volume, efficient video retrieval systems have become increasingly essential. However, our system still underperforms on queries involving temporal or action-related information. This limitation stems from the reliance on Text-to-Image (T2I) retrieval models, such as BEiT and BLIP, whose architectures are inherently image-based. In contrast, Text-to-Video (T2V) retrieval models, such as CLIP4Clip and TS2Net, are built upon pretrained backbones like CLIP and incorporate simple yet effective temporal modeling mechanisms, which enhance the system\u2019s ability to understand temporal aspects in textual queries. For our participation in the TRECVID 2025 Ad-hoc Video Search (AVS) task, we have integrated several T2V models into both the initial retrieval stage and the fusion step, in addition to the existing T2I models. This integration not only boosts the overall average precision (AP) score but also improves system diversity and recall. To further leverage the increased recall, we employ a reranking step using several Large Vision-Language Models (LVLMs). These models, equipped with advanced reasoning capabilities, can better interpret complex or ambiguous query elements, such as exclusion terms, that are often challenging for smaller T2I/T2V models to handle effectively. Evaluated on the AVS 24 and 25 main tasks, our system achieves xinfAP scores of 0.4334 and 0.4361, respectively, demonstrating the effectiveness of combining diverse T2V models with multi-VLLM reranking.",
+      "bibtex": "\n@inproceedings{NII_UIT-trec2025-papers-proc-1,\ntitle={Exploiting Temporal and Semantic Diversity: A Multi-Stage Retrieval\u2013Reranking Pipeline for AVS 2025},\nauthor={Thuyen Tran Doan and Bao Tran and Tien Do and Tien-Dung Mai and Thanh Duc Ngo and Duy-Dinh Le and Shin'ichi Satoh},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "meisei-trec2025-papers-proc-1": {
+      "file": "meisei.avs.pdf",
+      "pid": "meisei",
+      "key": "meisei-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/meisei.avs.pdf",
+      "title": "VLM-based Binary Judgment Re-ranking for TREC 2025 Ad-hoc Video Search",
+      "author": [
+        "Kazuya Ueki"
+      ],
+      "abstract": "We participated in the Ad-hoc Video Search (AVS) task at TREC 2025. Building upon our previous system, we aimed to further enhance search performance through a re-ranking approach. Our method employs multiple state-of-the-art Vision-Language Models (VLMs) to verify whether retrieved video shots truly match a given query, enabling more accurate semantic filtering. Among the 29 systems submitted, our four runs achieved the top four ranks, demonstrating the effectiveness of the proposed VLM-based binary judgment strategy. These results confirm the strong potential of recent VLMs to improve large-scale video retrieval.",
+      "bibtex": "\n@inproceedings{meisei-trec2025-papers-proc-1,\ntitle={VLM-based Binary Judgment Re-ranking for TREC 2025 Ad-hoc Video Search},\nauthor={Kazuya Ueki},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ccilab-trec2025-papers-proc-1": {
+      "file": "ccilab.avs.pdf",
+      "pid": "ccilab",
+      "key": "ccilab-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ccilab.avs.pdf",
+      "title": "Doshisha University at TREC 2025 AVS Task",
+      "author": [
+        "Dai Morisaki",
+        "Miho Ohsaki",
+        "Kimiaki Shirahama"
+      ],
+      "abstract": "This paper presents the result obtained by Co-creation Informatics Laboratory (ccilab), Doshisha University on Ad-hoc Video Search (AVS) task. Our initial plan was to test the performance of a latest vision-language model, especially SigLip2 [1]. However, in our preliminary experiments, features extracted by the pre-trained SigLip2 available on [2] did not work at all. Thus, our submitted run F_M_C_D_ccilab.25.1 was obtained using a basic vision-language model, namely OpenAI CLIP [3], especially the pre-trained one released on [4]. The MAPs of our submitted run are 0.082 and 0.055 when using the 2024 ground truth and the combination of the 2024 and 2025 ground truths, respectively.",
+      "bibtex": "\n@inproceedings{ccilab-trec2025-papers-proc-1,\ntitle={Doshisha University at TREC 2025 AVS Task},\nauthor={Dai Morisaki and Miho Ohsaki and Kimiaki Shirahama},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ncsu-las-trec2025-papers-proc-2": {
+      "file": "ncsu-las.avs.pdf",
+      "pid": "ncsu-las",
+      "key": "ncsu-las-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ncsu-las.avs.pdf",
+      "title": "Laboratory for Analytic Sciences in TREC 2025 Ad-hoc Video Search",
+      "author": [
+        "Edward Sheriff",
+        "John Nolan",
+        "Yue Wang",
+        "Xi Niu"
+      ],
+      "abstract": "This paper describes the Laboratory for Analytic Sciences (LAS) participation in the 2025 TREC Ad-hoc Video Search (AVS) task on the V3C2 collection. Motivated by deployment settings with constrained bandwidth and compute, our systems use a scalable keyframe-based text-to-video retrieval pipeline with dense 1 fps indexing and cosine-similarity search. We profile contrastive vision\u2013language embedding models to select an efficient visual backbone for large-scale indexing over 4.5M keyframes. At query time, we evaluate training-free enhancements aimed at improving recall and ranking, including LLM-based semantic expansion, modality-aware query decomposition, Vision\u2013Language Model (VLM)\u2013based relevance scoring and reranking, and selectively triggered CLAP audio fusion for topics implying non-speech sounds.\n\nOur results emphasize the role of Vision\u2013Language Models (VLMs), including large multimodal generative models such as gpt-4.1-mini and phi-3.5-vision, as relevance judges. VLM scores align closely with human judgments on prior topics and provide a useful reranking signal, though some mismatches persist. Disagreements are largely attributable to lexical ambiguity, subjective topic phrasing, and temporal uncertainty from single-keyframe evidence. Across six official runs spanning four workflows, VLM reranking yields the largest gains, with VLM quality emerging as the most influential variable: when operating over identical candidate pools, gpt-4.1-mini improves performance on 19 of 20 topics relative to phi-3.5-vision. Semantic expansion followed by gpt-4.1-mini reranking achieves our best score of 0.399 mean infAP.",
+      "bibtex": "\n@inproceedings{ncsu-las-trec2025-papers-proc-2,\ntitle={Laboratory for Analytic Sciences in TREC 2025 Ad-hoc Video Search},\nauthor={Edward Sheriff and John Nolan and Yue Wang and Xi Niu},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "AFRL-trec2025-papers-proc-1": {
+      "file": "AFRL.avs.pdf",
+      "pid": "AFRL",
+      "key": "AFRL-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/AFRL.avs.pdf",
+      "title": "AFRL at TREC 2025: Zero-Shot Human-Free Video Search with Caption Expansion",
+      "author": [
+        "Andrew Young",
+        "Emily Conway",
+        "Jeremy Gwinnup"
+      ],
+      "abstract": "We describe the Air Force Research Laboratory\u2019s submission to the TREC 2025 Ad-hoc Video Search (AVS) task. Our approach addresses the challenge of indexing and searching video content without human-generated metadata by employing modern multimodal large language models for caption generation. We upgrade from traditional short-caption baselines generating 7-word descriptions to state-of-the-art models producing up to 100-word descriptions with inter-frame context awareness. Our system integrates three components: caption expansion for richer semantic coverage, context-aware learning through weighted concept banks and unlikelihood training for better embeddings, and query decomposition with question-answering models for precise re-ranking. While our official submission encountered critical integration failures resulting in poor performance, we present our methodology, analyze the failures, and demonstrate the viability of our core approach through preliminary validation results.",
+      "bibtex": "\n@inproceedings{AFRL-trec2025-papers-proc-1,\ntitle={AFRL at TREC 2025: Zero-Shot Human-Free Video Search with Caption Expansion},\nauthor={Andrew Young and Emily Conway and Jeremy Gwinnup},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-3": {
+      "file": "Overview_avs.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-3",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_avs.pdf",
+      "title": "TREC 2025 Ad-hoc Video Search (AVS) Track Overview",
+      "author": [
+        "George Awad"
+      ],
+      "abstract": "The Ad-hoc Video Search (AVS) task at TREC continues to serve as a long-running benchmark for measuring progress in open-vocabulary video retrieval. The 2025 cycle builds on more than a decade of work and reflects the rapidly evolving landscape of multimodal and vision-language models. This overview describes the task design, dataset characteristics, evaluation protocol, participating teams, and the general retrieval trends observed during this assessment cycle.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-3,\ntitle={TREC 2025 Ad-hoc Video Search (AVS) Track Overview},\nauthor={George Awad},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "CERTH-ITI-trec2025-papers-proc-1": {
+      "file": "CERTH-ITI.avs.vqa.pdf",
+      "pid": "CERTH-ITI",
+      "key": "CERTH-ITI-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/CERTH-ITI.avs.vqa.pdf",
+      "title": "MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025",
+      "author": [
+        "Andreas Goulas",
+        "Damianos Galanopoulos",
+        "Ioannis Patras",
+        "Vasileios Mezaris"
+      ],
+      "abstract": "This paper presents the overview of the runs related to the Ad-hoc Video Search (AVS) and Video Question Answering (VQA) tracks of TRECVID 2025 on behalf of the CERTH-ITI team. For the AVS track, we introduce a two-stage framework built on foundation models. In the first stage, multiple vision\u2013language models (VLMs) encode both the input query, augmented through LLM-generated rephrasings, and the candidate video shots, producing weighted similarity scores for initial retrieval. In the second stage, we utilize a Multimodal-LLM(MLLM)-based reranking module that evaluates the semantic alignment between each shot among the top-N highest-ranked ones and the original query, generating updated relevance scores for reordering these shots. This MLLM-driven reranking significantly improves contextual matching and produces more accurate final rankings without requiring any model training. Regarding the VQA track, we fine-tune an audio-visual MLLM model on the provided TRECVID training dataset and we implement an inference-time scaling technique to enhance the multimodal understanding capabilities of the MLLM. For the open-ended Answer Generation (AG) task, we aggregate multiple model responses per question via a majority vote. The responses are generated with greedy sampling from different random frame subsets of the video and they are ranked based on the number of votes. For the Multiple-Choice (MC) task, instead of voting, we use mean pooling on the logits assigned by the fine-tuned model to each candidate response. Through the combination of fine-tuning and frame subset ensembling we achieve the highest score across 3 metrics in the VQA AG task and the second highest in the VQA MC task.",
+      "bibtex": "\n@inproceedings{CERTH-ITI-trec2025-papers-proc-1,\ntitle={MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025},\nauthor={Andreas Goulas and Damianos Galanopoulos and Ioannis Patras and Vasileios Mezaris},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "tot": {
+    "webis-trec2025-papers-proc-1": {
+      "file": "webis.tot.pdf",
+      "pid": "webis",
+      "key": "webis-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/webis.tot.pdf",
+      "title": "Webis at TREC 2025: Tip-of-the-Tongue Track and AutoJudge",
+      "author": [
+        "Maik Fr\u00f6be",
+        "Jan Heinrich Merker",
+        "Eric Oliver Schmidt",
+        "Martin Potthast",
+        "Matthias Hagen"
+      ],
+      "abstract": "This paper describes the Webis Group\u2019s participation in the 2025 edition of TREC. We participated in the Tip-of-the-Tongue track and the pilot round of the AutoJudge track. For our participation in the Tip-of-the-Tongue track, we re-executed our query relaxation strategies that we developed in our previous years submissions (removing terms that likely reduce retrieval effectiveness). For the pilot round of the AutoJudge track we apply axiomatic thinking by using preferences and features from all 29 axiomatic constraints for retrieval augmented generation that are implemented in the ir_axioms package (evaluation is in progress).",
+      "bibtex": "\n@inproceedings{webis-trec2025-papers-proc-1,\ntitle={Webis at TREC 2025: Tip-of-the-Tongue Track and AutoJudge},\nauthor={Maik Fr\u00f6be and Jan Heinrich Merker and Eric Oliver Schmidt and Martin Potthast and Matthias Hagen},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "SRCB-trec2025-papers-proc-1": {
+      "file": "SRCB.mllm.tot.pdf",
+      "pid": "SRCB",
+      "key": "SRCB-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/SRCB.mllm.tot.pdf",
+      "title": "SRCB at TREC 2025: Million LLMs and Tip-of-the-Tongue Tracks",
+      "author": [
+        "Hongyu Li",
+        "Yuming Zhang",
+        "Junyu Zhou",
+        "Yongwei Zhang",
+        "Shanshan Jiang",
+        "Bin Dong"
+      ],
+      "abstract": "This paper reports the performance of SRCB\u2019s system in the Million LLMs and Tip-of-the-Tongue tracks. For the Million LLM Track, we mainly rely on powerful LLMs and various methods to construct the missing training labels. And then, we use the constructed training data and devise several approaches to achieve the ranking target and conduct experiments. For the Tip-of-the-Tongue task, we propose a retrieval framework that integrates dense and LLM-based components. Original queries are transformed into cue lists, and additional data are used to fine-tune both the dense retriever and re-ranker. Furthermore, retrieval results from LLMs are incorporated to supplement the reranker, and the final ranking is produced using an LLM reranker.",
+      "bibtex": "\n@inproceedings{SRCB-trec2025-papers-proc-1,\ntitle={SRCB at TREC 2025: Million LLMs and Tip-of-the-Tongue Tracks},\nauthor={Hongyu Li and Yuming Zhang and Junyu Zhou and Yongwei Zhang and Shanshan Jiang and Bin Dong},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "UAmsterdam-trec2025-papers-proc-2": {
+      "file": "UAmsterdam.tot.pdf",
+      "pid": "UAmsterdam",
+      "key": "UAmsterdam-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/UAmsterdam.tot.pdf",
+      "title": "Hedge Removal, Query Drift, and the Simulation Gap in Tip-of-the-Tongue Retrieval",
+      "author": [
+        "Bruno N. Sotic",
+        "Jaap Kamps"
+      ],
+      "abstract": "Retrieving known items from vague, verbose queries (the \u201cTip-of-the-Tongue\u201d or ToT problem) poses a unique challenge for information retrieval. In the TREC 2025 ToT Track, we investigated linguistic preprocessing strategies (such as hedge removal and negation penalties) and hybrid retrieval methods across simulated and human-generated queries. Our experiments reveal a substantial divergence between LLM-simulated development data and the official test set. Hedge removal yielded large gains on verbose synthetic queries (+25.4% NDCG on dev3), but minimal improvement on sparse human queries (+2.7% on test, not significant). Negation penalties produced no measurable effect across all conditions. Pseudo-Relevance Feedback (RM3) consistently degraded performance, amplifying query drift rather than resolving vocabulary mismatch. Analysis of the recall pool reveals a fundamental bottleneck: only 32% of target documents appeared among the top 100 BM25 results on the test set. Within this constraint, hybrid dense reranking improved early precision by 10.6% on hard queries where lexical matching failed, but degraded performance on queries with strong term overlap. We conclude that systems optimized on LLM-simulated ToT data risk overfitting to synthetic linguistic patterns that do not reflect the sparse, fragmented nature of real human memory retrieval.",
+      "bibtex": "\n@inproceedings{UAmsterdam-trec2025-papers-proc-2,\ntitle={Hedge Removal, Query Drift, and the Simulation Gap in Tip-of-the-Tongue Retrieval},\nauthor={Bruno N. Sotic and Jaap Kamps},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "DS_GT-trec2025-papers-proc-1": {
+      "file": "DS@GT.tot.pdf",
+      "pid": "DS@GT",
+      "key": "DS_GT-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DS@GT.tot.pdf",
+      "title": "DS@GT at TREC TOT 2025: Bridging Vague Recollection with Fusion Retrieval and Learned Reranking",
+      "author": [
+        "Wenxin Zhou",
+        "Ritesh Mehta",
+        "Anthony Miyaguchi"
+      ],
+      "abstract": "We develop a two-stage retrieval system that combines multiple complementary retrieval methods with a learned reranker and LLM-based reranking, to address the TREC Tip-of-the-Tongue (ToT) task. In the first stage, we employ hybrid retrieval that merges LLM-based retrieval, sparse (BM25), and dense (BGE-M3) retrieval methods. We also introduce topic-aware multi-index dense retrieval that partitions the Wikipedia corpus into 24 topical domains. In the second stage, we evaluate both a trained LambdaMART reranker and LLM-based reranking. To support model training, we generate 5000 synthetic ToT queries using LLMs. Our best system achieves recall of 0.66 and NDCG@1000 of 0.41 on the test set by combining hybrid retrieval with Gemini-2.5-flash reranking, demonstrating the effectiveness of fusion retrieval.",
+      "bibtex": "\n@inproceedings{DS_GT-trec2025-papers-proc-1,\ntitle={DS@GT at TREC TOT 2025: Bridging Vague Recollection with Fusion Retrieval and Learned Reranking},\nauthor={Wenxin Zhou and Ritesh Mehta and Anthony Miyaguchi},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "ufmg-trec2025-papers-proc-1": {
+      "file": "ufmg.tot.pdf",
+      "pid": "ufmg",
+      "key": "ufmg-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/ufmg.tot.pdf",
+      "title": "UFMG at TREC 2025: Retriever-Aligned Query Rewriting for Tip-of-the-Tongue Retrieval",
+      "author": [
+        "Arthur Pontes Nader",
+        "Rodrygo L. T. Santos"
+      ],
+      "abstract": "Tip-of-the-Tongue queries are difficult to rewrite due to vague user descriptions and limited supervised training data. We address this by generating rewrite preference pairs automatically from dense and cross-encoder retrieval scores, enabling a reliable dataset for fine-tuning directly on ranker preferences. We compare prompt tuning, domain-specific DPO, and general DPO models within a Tree-of-Thoughts rewriting and retrieval pipeline. Results on the TREC Tip-of-the-Tongue track show steady gains from prompt tuning to DPO, with a GPT-5-nano ensemble of all runs achieving our best performance among our submissions (NDCG@1000 = 0.277, MRR@1000 = 0.199).",
+      "bibtex": "\n@inproceedings{ufmg-trec2025-papers-proc-1,\ntitle={UFMG at TREC 2025: Retriever-Aligned Query Rewriting for Tip-of-the-Tongue Retrieval},\nauthor={Arthur Pontes Nader and Rodrygo L. T. Santos},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "mst-trec2025-papers-proc-1": {
+      "file": "mst.tot.pdf",
+      "pid": "mst",
+      "key": "mst-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/mst.tot.pdf",
+      "title": "Single-Turn LLM Reformulation Powered Multi-Stage Hybrid Re-Ranking for Tip-of-the-Tongue Known-Item Retrieval",
+      "author": [
+        "Debayan Mukhopadhyay",
+        "Utshab Kumar Ghosh",
+        "Shubham Chatterjee"
+      ],
+      "abstract": "Retrieving known items from vague, partial, or inaccurate descriptions, a phenomenon known as Tip-of-the-Tongue (ToT) retrieval, remains a significant challenge for modern information retrieval systems. Our approach integrates a single call to an 8B-parameter Large Language Model (LLM) using a model agnostic prompt for query reformulation and controlled expansion to bridge the gap between ill-formed ToT queries and well-specified information needs in scenarios where Pseudo-Relevance Feedback (PRF) based expansion methods are rendered ineffective, due to poor first stage Recall and Ranking using the raw queries, resulting in expansion using the incorrect documents. Importantly, the LLM employed in our framework was deliberately kept generic: it was not fine-tuned for Tip-of-the-Tongue (ToT) queries, nor adapted to any specific content domains (e.g., movies, books, landmarks). This design choice underscores that the observed gains stem from the formulation of the proposed prompting and expansion strategy itself, rather than from task or domain-specific specialization of the underlying model. Rewritten queries are then processed by a multi-stage retrieval pipeline consisting of an initial sparse retrieval stage (BM25), followed by an ensemble of bi-encoder and late-interaction re-rankers (Contriever, E5-large-v2, and ColBERTv2), cross-encoder re-ranking using monoT5, and a final list-wise re-ranking stage powered by a 72B-parameter LLM (Qwen 2.5 Instruct, 4-bit quantized). Experiments on the datasets provided in the 2025 TREC-ToT track show that supplying original user queries directly to this otherwise competitive multi-stage ranking pipeline still yields poor retrieval effectiveness, highlighting the central role of query formulation in ToT scenarios. In contrast our light-weight LLM based pre-retrieval query transformation improves the initial Recall net by 20.61% and then subsequent re-ranking using the re-written queries improves nDCG@10 by 33.88%, MRR by 29.92% and Map@10 by 29.98% over the same pipeline operating on raw queries, indicating that it serves as a highly cost-effective intervention, unlocking substantial performance gains and enabling downstream retrievers and rankers to realize their full potential in Tip-of-the-Tongue retrieval.",
+      "bibtex": "\n@inproceedings{mst-trec2025-papers-proc-1,\ntitle={Single-Turn LLM Reformulation Powered Multi-Stage Hybrid Re-Ranking for Tip-of-the-Tongue Known-Item Retrieval},\nauthor={Debayan Mukhopadhyay and Utshab Kumar Ghosh and Shubham Chatterjee},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "DUTH-trec2025-papers-proc-4": {
+      "file": "DUTH.tot.pdf",
+      "pid": "DUTH",
+      "key": "DUTH-trec2025-papers-proc-4",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DUTH.tot.pdf",
+      "title": "Bridging Lexical and Neural Ranking for Topic-Oriented Retrieval",
+      "author": [
+        "Georgios Arampatzis",
+        "Konstantina Safouri",
+        "Avi Arampatzis"
+      ],
+      "abstract": "This paper presents the DUTH team\u2019s participation in the TREC Tip-of-the-Tongue (TREC-TOT) 2025 shared task. Although we explored a hybrid retrieval pipeline combining BM25 with Sentence-BERT dense embeddings and a MiniLM-based cross-encoder during development, our official submitted runs rely exclusively on unsupervised lexical retrieval models implemented in the Terrier and PyTerrier frameworks. The submitted systems integrate multiple probabilistic models\u2014including BM25, Divergence From Randomness variants, and query-likelihood language models\u2014with RM3 pseudo-relevance feedback and Reciprocal Rank Fusion. This multi-stage lexical architecture aims to maximize early precision and robust recall for underspecified Tip-of-the-Tongue queries. Experiments on the official TREC-TOT 2025 development split show that the fused lexical pipelines achieve strong performance across early ranking and recall-based metrics, highlighting the competitiveness of carefully tuned lexical ensembles for memory-based retrieval. Hybrid dense re-ranking demonstrated improvements during development but was not part of the official submission.",
+      "bibtex": "\n@inproceedings{DUTH-trec2025-papers-proc-4,\ntitle={Bridging Lexical and Neural Ranking for Topic-Oriented Retrieval},\nauthor={Georgios Arampatzis and Konstantina Safouri and Avi Arampatzis},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "coordinators-trec2025-papers-proc-2": {
+      "file": "Overview_tot.pdf",
+      "pid": "overview",
+      "key": "coordinators-trec2025-papers-proc-2",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/Overview_tot.pdf",
+      "title": "OVERVIEW OF THE TREC 2025 TIP-OF-THE-TONGUE TRACK",
+      "author": [
+        "Jaime Arguello",
+        "Fernando Diaz",
+        "Maik Fr\u00f6ebe",
+        "To Eun Kim",
+        "Bhaskar Mitra"
+      ],
+      "abstract": "Tip-of-the-tongue (ToT) known-item retrieval involves re-finding an item for which the searcher does not reliably recall an identifier. ToT information requests (or queries) are verbose and tend to include several complex phenomena, making them especially difficult for existing information retrieval systems. The TREC 2025 ToT track focused on a single ad-hoc retrieval task. This year, we extended the track to general domain and incorporated different sets of test queries from diverse sources, namely from the MS-ToT dataset, manual topic development, and LLM-based synthetic query generation. This year, 9 groups (including the track coordinators) submitted 32 runs.",
+      "bibtex": "\n@inproceedings{coordinators-trec2025-papers-proc-2,\ntitle={OVERVIEW OF THE TREC 2025 TIP-OF-THE-TONGUE TRACK},\nauthor={Jaime Arguello and Fernando Diaz and Maik Fr\u00f6ebe and To Eun Kim and Bhaskar Mitra},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  },
+  "product": {
+    "DUTH-trec2025-papers-proc-5": {
+      "file": "DUTH.product.pdf",
+      "pid": "DUTH",
+      "key": "DUTH-trec2025-papers-proc-5",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/DUTH.product.pdf",
+      "title": "Precision by Design: RM3 and Fusion in Product Search",
+      "author": [
+        "Georgios Arampatzis",
+        "Symeon Symeonidis",
+        "Avi Arampatzis"
+      ],
+      "abstract": "In this work, we present the fully lexical and reproducible system developed by the DUTH team for the TREC 2025 Product Search & Recommendation track, aiming to improve performance on task-oriented e-commerce queries. Such queries (e.g., home office makeover, birthday party essentials) often perform poorly in purely lexical retrieval systems because they express high-level user intents rather than concrete product attributes. Our system indexes approximately 1.08M products using Lucene/Pyserini, retrieves with BM25 (tuned to k1=0.9, b=0.4), and bridges the intent\u2013metadata gap through carefully calibrated RM3 pseudo-relevance feedback. For the interactive setting, we automatically generate four PRF-based query reformulations per topic and aggregate complementary signals using weighted Reciprocal Rank Fusion. The system requires neither neural re-ranking nor external resources, runs efficiently on a single CPU node, and produces standard six-column TREC runs with strict de-duplication. Official evaluation results confirm that RM3 and fusion yield consistent improvements over the BM25 baseline across task completion nDCG, MAP, and Essential Recall@1000. These findings highlight that thoughtful lexical reformulation, classical PRF, and simple fusion strategies remain strong and efficient baselines for task-oriented product search.",
+      "bibtex": "\n@inproceedings{DUTH-trec2025-papers-proc-5,\ntitle={Precision by Design: RM3 and Fusion in Product Search},\nauthor={Georgios Arampatzis and Symeon Symeonidis and Avi Arampatzis},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    },
+    "JBNU-trec2025-papers-proc-1": {
+      "file": "jbnu.product.pdf",
+      "pid": "jbnu",
+      "key": "JBNU-trec2025-papers-proc-1",
+      "url": "https://trec.nist.gov/pubs/trec34/papers/jbnu.product.pdf",
+      "title": "JBNU at TREC 2025 Product Search and Recommendations Track",
+      "author": [
+        "Seong-Hyuk Yim",
+        "Jae-Young Park",
+        "Woo-Seok Choi",
+        "Gi-Taek An",
+        "Kyung-Soon Lee"
+      ],
+      "abstract": "This paper presents the JBNU team\u2019s participation in the TREC 2025 Product Search and Recommendations Track. For the Search Task, we develop two complementary query reformulation strategies: an LLM-driven method that generates structured Lucene-style reformulations to reduce query ambiguity, and a multimodal approach that leverages a vision\u2013language model (VLM) to extract additional semantic cues from web-sourced images. For the Recommendation Task, we adopt a two-stage architecture in which neural retrieval models (dense and learned sparse) generate candidate products, and relation classification\u2014performed by either an LLM or a fine-tuned BERT model\u2014reranks them as substitutes or complements, with final lists refined through weighted score aggregation. Experimental results show that both LLM-based query reformulation and classification-driven reranking consistently improve effectiveness across tasks. Overall, the study demonstrates that lightweight LLM components, when strategically integrated into retrieval and recommendation pipelines, provide a scalable and robust approach to product understanding in the TREC setting.",
+      "bibtex": "\n@inproceedings{JBNU-trec2025-papers-proc-1,\ntitle={JBNU at TREC 2025 Product Search and Recommendations Track},\nauthor={Seong-Hyuk Yim and Jae-Young Park and Woo-Seok Choi and Gi-Taek An and Kyung-Soon Lee},\nbooktitle={Proceedings of the 34th Text {REtrieval} Conference (TREC 2025)},\nyear=2025,\naddress={Gaithersburg, Maryland},\nseries={NIST SP xxxx}\n}\n"
+    }
+  }
+}

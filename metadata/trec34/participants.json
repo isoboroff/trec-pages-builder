@@ -1,0 +1,527 @@
+{
+    "digsci": {
+        "pid": "digsci",
+        "organization": "Digital Science",
+        "name": "Trevor Hubbard",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UTokyo": {
+        "pid": "UTokyo",
+        "organization": "The University of Tokyo",
+        "name": "Sho Fukada",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "ucsc": {
+        "pid": "ucsc",
+        "organization": "IRKM Lab at University of California Santa Cruz",
+        "name": "Yi Zhang",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "guidance": {
+        "pid": "guidance",
+        "organization": "ANR Guidance",
+        "name": "Benjamin Piwowarski",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "GenAIus": {
+        "pid": "GenAIus",
+        "organization": "GenAIus Technologies",
+        "name": "Reyyan Yeniterzi",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UAmsterdam": {
+        "pid": "UAmsterdam",
+        "organization": "University of Amsterdam",
+        "name": "Jaap Kamps",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "tcna": {
+        "pid": "tcna",
+        "organization": "Toyota Connected North America Inc",
+        "name": "Lokesh Kumar Viswavarapu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "cfdalab": {
+        "pid": "cfdalab",
+        "organization": "Computational Finance and Data Analytics Lab",
+        "name": "Che-Cheng Wu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "CLaC": {
+        "pid": "CLaC",
+        "organization": "Computational Linguistics at Concordia",
+        "name": "Harikrishnan Gurushankar Saisudha",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "CLaC Lab": {
+        "pid": "CLaC Lab",
+        "organization": "Computational Linguistics at Concordia",
+        "name": "Ganesh Chandrasekar",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "hltcoe": {
+        "pid": "hltcoe",
+        "organization": "Human Lang Tech COE at Johns Hopkins University",
+        "name": "Dawn Lawrie",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "IDACCS": {
+        "pid": "IDACCS",
+        "organization": "IDA Center for Computing Sciences",
+        "name": "John Conroy",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "dal": {
+        "pid": "dal",
+        "organization": "Dalhousie University",
+        "name": "Jitansh Arora",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "dfki": {
+        "pid": "dfki",
+        "organization": "DFKI",
+        "name": "Alonso Palomino",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "TREMA-UNH": {
+        "pid": "TREMA-UNH",
+        "organization": "TREMA lab at the University of New Hampshire",
+        "name": "Laura Dietz",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "ii_research": {
+        "pid": "ii_research",
+        "organization": "II-Lab, University of Tsukuba",
+        "name": "Haitao Yu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "MITLL": {
+        "pid": "MITLL",
+        "organization": "MIT Lincoln Laboratory",
+        "name": "Daniel Gwon",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "uniud": {
+        "pid": "uniud",
+        "organization": "University of Udine",
+        "name": "Riccardo Lunardi",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "WING-II": {
+        "pid": "WING-II",
+        "organization": "National University of Singapore",
+        "name": "II WING",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "RMIT-IR": {
+        "pid": "RMIT-IR",
+        "organization": "RMIT University",
+        "name": "Shuoqi Sun",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "GEHC-HTIC": {
+        "pid": "GEHC-HTIC",
+        "organization": "GE Healthcare",
+        "name": "Soumya Sahoo",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "tus": {
+        "pid": "tus",
+        "organization": "Tokyo University of Science",
+        "name": "Yukio Uematsu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "webis": {
+        "pid": "webis",
+        "organization": "Webis @ Jena, Leipzig, Weimar",
+        "name": "Jan Heinrich Merker",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "ufmg": {
+        "pid": "ufmg",
+        "organization": "Universidade Federal de Minas Gerais",
+        "name": "Rodrygo Santos",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UIUC": {
+        "pid": "UIUC",
+        "organization": "University of Illinois Urbana Champaign",
+        "name": "Dean Alvarez",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "JBNU": {
+        "pid": "JBNU",
+        "organization": "Jeonbuk National University",
+        "name": "seonghyuk yim",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "Trec-PSRT-Orgs": {
+        "pid": "Trec-PSRT-Orgs",
+        "organization": "Trec Product Search and Recommendations Organizers",
+        "name": "Surya K",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "indelab": {
+        "pid": "indelab",
+        "organization": "Intelligent Data Engineering Lab, UvA",
+        "name": "Jan-Christoph Kalo",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "uvairlab": {
+        "pid": "uvairlab",
+        "organization": "University of Amsterdam, Information Retrieval Lab",
+        "name": "Gabrielle Poerwawinata",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UDInfo": {
+        "pid": "UDInfo",
+        "organization": "Infolab at University of Delaware",
+        "name": "Hui Fang",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "ccilab": {
+        "pid": "ccilab",
+        "organization": "Co-creation Informatics Laboratory, Doshisha Univ.",
+        "name": "Kimiaki Shirahama",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "cycraft": {
+        "pid": "cycraft",
+        "organization": "CyCraft",
+        "name": "Tz-Huan Hsu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "mst": {
+        "pid": "mst",
+        "organization": "Missouri University of Science and Technology",
+        "name": "Shubham Chatterjee",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "SIB": {
+        "pid": "SIB",
+        "organization": "Swiss Institute of Bioinformatics",
+        "name": "Luc Mottin",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "h2oloo": {
+        "pid": "h2oloo",
+        "organization": "University of Waterloo",
+        "name": "Jimmy Lin",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "AFRL": {
+        "pid": "AFRL",
+        "organization": "Air Force Research Laboratory",
+        "name": "Jeremy Gwinnup",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "CERTH-ITI": {
+        "pid": "CERTH-ITI",
+        "organization": "Centre for Research and Technology Hellas",
+        "name": "Andreas Goulas",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "DS@GT": {
+        "pid": "DS@GT",
+        "organization": "Data Science @ Georgia Tech",
+        "name": "Wenxin Zhou",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "InfoLab": {
+        "pid": "InfoLab",
+        "organization": "University of Delaware",
+        "name": "Damian Martinez",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "kslab": {
+        "pid": "kslab",
+        "organization": "Nagaoka University of Technology",
+        "name": "Cristina Isabel Gonzalez Gomez",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UvA": {
+        "pid": "UvA",
+        "organization": "University of Amsterdam",
+        "name": "Jesse Wonnink",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "IITJ": {
+        "pid": "IITJ",
+        "organization": "Indian Institute of Technology Jodhpur",
+        "name": "Prasenjeet Roy",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "ncsu-las": {
+        "pid": "ncsu-las",
+        "organization": "NCSU LAS",
+        "name": "Elizabeth Richerson",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "clip2025": {
+        "pid": "clip2025",
+        "organization": "National Chengchi University",
+        "name": "Chan-He Ten",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "NII_UIT": {
+        "pid": "NII_UIT",
+        "organization": "National Institute of Informatics (NII), HCM-UIT",
+        "name": "Tien Do",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "AMU": {
+        "pid": "AMU",
+        "organization": "Adam Mickiewicz University",
+        "name": "Piotr Jablonski",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "grilllab": {
+        "pid": "grilllab",
+        "organization": "GRILL Lab",
+        "name": "Paul Owoicho",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "WHU-NERCMS": {
+        "pid": "WHU-NERCMS",
+        "organization": "WHU-NERCMS, Wuhan, China",
+        "name": "Chao Liang",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "DUTH": {
+        "pid": "DUTH",
+        "organization": "Democritus University of Thrace",
+        "name": "Giorgos Arampatzis",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "SZUAI": {
+        "pid": "SZUAI",
+        "organization": "Shenzhen Univerisity Artificial Intelligence",
+        "name": "Jiaxin Wu",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "DFKI": {
+        "pid": "DFKI",
+        "organization": "Deutsche Forschungszentrum f\u00fcr K\u00fcnstliche Intellig",
+        "name": "Alonso Palomino",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "HLTCOE": {
+        "pid": "HLTCOE",
+        "organization": "Human Language Technology Center of Excellence",
+        "name": "William Walden",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "coordinators": {
+        "pid": "coordinators",
+        "organization": "Track Coordinators",
+        "name": "Ian Soboroff",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "CSU": {
+        "pid": "CSU",
+        "organization": "Centrl South University",
+        "name": "gao jinchao",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "uva": {
+        "pid": "uva",
+        "organization": "University of Amsterdam",
+        "name": "Simon Lupart",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "EvalHLTCOE": {
+        "pid": "EvalHLTCOE",
+        "organization": "Human Language Technology Center of Excellence - Evaluation Team",
+        "name": "Will Walden",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "UR_trecking": {
+        "pid": "UR_trecking",
+        "organization": "University of Regensburg",
+        "name": "Gregor Donabauer",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "paulphys": {
+        "pid": "paulphys",
+        "organization": "Paul Hildebrandt",
+        "name": "Paul Hildebrandt",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "WaterlooClarke": {
+        "pid": "WaterlooClarke",
+        "organization": "University of Waterloo (Clarke)",
+        "name": "Charles Clarke",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "SCIAI": {
+        "pid": "SCIAI",
+        "organization": "Siena College Institute of Artificial Intelligence",
+        "name": "Sharon Small",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "uogTr": {
+        "pid": "uogTr",
+        "organization": "University of Glasgow Terrier Team",
+        "name": "Richard McCreadie",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "hltcoe-cascade": {
+        "pid": "hltcoe-cascade",
+        "organization": "JHU HLTCOE SCALE25 gen cascade",
+        "name": "Kenton Murray",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "hltcoe-multiagt": {
+        "pid": "hltcoe-multiagt",
+        "organization": "JHU HLTCOE SCALE25 gen multiagent",
+        "name": "Dawn Lawrie",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "hltcoe-retrieve": {
+        "pid": "hltcoe-retrieve",
+        "organization": "JHU HLTCOE SCALE25 retrieve",
+        "name": "Andrew Yates",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "hltcoe-rerank": {
+        "pid": "hltcoe-rerank",
+        "organization": "JHU HLTCOE SCALE25 rerank",
+        "name": "Dylan Ju",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "IRIT-ISIR-EV": {
+        "pid": "IRIT-ISIR-EV",
+        "organization": "Institut de Recherche en Informatique de Toulouse",
+        "name": "Hanane Djedal",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "NIT Agartala": {
+        "pid": "NIT Agartala",
+        "organization": "National Institute of Technology, Agartala",
+        "name": "Aparajita Sinha",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "dgthesis": {
+        "pid": "dgthesis",
+        "organization": "Dario Giovannini Thesis at TU Wien",
+        "name": "Dario Giovannini",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "WueRAG": {
+        "pid": "WueRAG",
+        "organization": "WueRAG",
+        "name": "Julia Wunderle",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "CUET": {
+        "pid": "CUET",
+        "organization": "Chittagong University of Engineering & Technology",
+        "name": "SHITI CHOWDHURY",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "NITATREC": {
+        "pid": "NITATREC",
+        "organization": "NIT Agartala TREC RAG Team",
+        "name": "Aparajita Sinha",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "polito": {
+        "pid": "polito",
+        "organization": "Politecnico di Torino",
+        "name": "Daniele Rege Cambrin",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "SRCB": {
+        "pid": "SRCB",
+        "organization": "Ricoh Software Research Center (Beijing) Co., Ltd.",
+        "name": "Shanshan Jiang",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "meisei": {
+        "pid": "meisei",
+        "organization": "Meisei University",
+        "name": "Kazuya Ueki",
+        "trec": "trec34",
+        "year": 2025
+    },
+    "usiir": {
+        "pid": "usiir",
+        "organization": "Universit\u00e0 della Svizzera italiana",
+        "name": "Lili Lu",
+        "trec": "trec34",
+        "year": 2025
+    }
+}

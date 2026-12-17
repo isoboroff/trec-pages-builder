@@ -1,0 +1,136 @@
+{
+  "avs": {
+    "corpus": "https://www-nlpir.nist.gov/projects/tv2025/data.html#V3C2",
+    "topics": "https://www-nlpir.nist.gov/projects/tv2024/pastdata/ad.hoc.search/tv24.avs.topics.txt",
+    "qrels": "http://www-nlpir.nist.gov/projects/tv2024/pastdata/ad.hoc.search/avs.qrels.main.tv24.tv25",
+    "ir_datasets": "",
+    "trec_webpage": "https://www-nlpir.nist.gov/projects/tv2025/avs.html",
+    "other": {}
+  },
+  "biogen": {
+    "corpus": "http://bionlp.nlm.nih.gov/biogen-2025-document-collection.zip",
+    "topics": {
+      "task-a": "https://trec.nist.gov/data/biogen/2025_task_a.json",
+      "task-b": "https://trec.nist.gov/data/biogen/2025_task_b.json"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-biogen.github.io/",
+      "nist": "https://trec.nist.gov/data/biogen2025.html"
+    }
+  },
+  "dragun": {
+    "corpus": "https://trec-rag.github.io/annoucements/2024-corpus-finalization//#ms-marco-v21-document-corpus---segmented-version",
+    "topics": "https://trec.nist.gov/data/dragun/trec-2025-dragun-topics.jsonl",
+    "qrels": "https://trec.nist.gov/data/dragun/DRAGUN.zip",
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-dragun.github.io/",
+      "nist": "https://trec.nist.gov/data/dragun2025.html"
+    }
+  },
+  "ikat": {
+    "corpus": "https://www.trecikat.com/data/",
+    "topics": "https://trec.nist.gov/data/ikat/2025_test_topics.json",
+    "qrels": {
+      "docs": "https://trec.nist.gov/data/ikat/2025-docs-qrels.txt",
+      "ptkb": "https://trec.nist.gov/data/ikat/2025-ptkb-qrels.txt",
+      "simulation": "https://trec.nist.gov/data/ikat/2025-simulation-assessments.zip"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://www.trecikat.com",
+      "nist": "https://trec.nist.gov/data/ikat2025.html"
+    }
+  },
+  "mllm": {
+    "corpus": "https://trec-mllm.github.io/",
+    "topics": "https://trec.nist.gov/data/mllm/2025-mllm-topics-final.jsonl",
+    "qrels": "https://trec.nist.gov/data/mllm/2025-mllm-topics-w-answers-final.jsonl",
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-mllm.github.io/",
+      "nist": "https://trec.nist.gov/data/mllm2025.html"
+    }
+  },
+  "product": {
+    "corpus": "https://huggingface.co/trec-product-search",
+    "topics": {
+      "search": "https://trec.nist.gov/data/product/2025-search-queries.csv",
+      "recommendation": "https://trec.nist.gov/data/product/2025-recommendation-queries.csv"
+    },
+    "qrels": {
+      "search": "https://trec.nist.gov/data/product/2025-qrels.search",
+      "recommendation": "https://trec.nist.gov/data/product/2025-qrels.rec"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-product-search.github.io/",
+      "nist": "https://trec.nist.gov/data/product2025.html"
+    }
+  },
+  "rag": {
+    "corpus": "https://trec-rag.github.io/annoucements/2025-rag25-corpus/",
+    "topics": {
+      "test": "https://trec.nist.gov/data/rag/trec25_narratives_final.json",
+      "with_subnarratives": "https://trec.nist.gov/data/rag/trec25_narratives_final_w_questions_w_sub_narratives_edit_20250822.json"
+    },
+    "qrels": {
+      "doc_relevance": "https://trec.nist.gov/data/rag/2025-rag-qrels.txt",
+      "nuggets": "https://github.com/castorini/trec25-rag.git"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-rag.github.io/",
+      "nist": "https://trec.nist.gov/data/rag2025.html"
+    }
+  },
+  "ragtime": {
+    "corpus": "https://huggingface.co/datasets/trec-ragtime/ragtime1",
+    "topics": {
+      "english_only": "https://trec.nist.gov/data/ragtime/ragtime25_main_eng.jsonl",
+      "full": "https://trec.nist.gov/data/ragtime/ragtime25_main_all.jsonl"
+    },
+    "qrels": {
+      "doc_relevance": "https://trec.nist.gov/data/ragtime/2025.mlir.qrels",
+      "doc_rel_with_gains:": "https://trec.nist.gov/data/ragtime/2025.mlir.qrels-gains",
+      "nugget_assignments": "https://trec.nist.gov/data/ragtime/ragtime2025-repgen-score-release.0303.tgz"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-ragtime.github.io/",
+      "nist": "https://trec.nist.gov/data/ragtime2025.html"
+    }
+  },
+  "tot": {
+    "corpus": "https://zenodo.org/records/15356599/files/trec-tot-2025-corpus.jsonl.gz",
+    "topics": {
+      "train": "https://zenodo.org/records/15356599/files/train-2025-queries.jsonl",
+      "dev1": "https://zenodo.org/records/15356599/files/dev1-2025-queries.jsonl",
+      "dev2": "https://zenodo.org/records/15356599/files/dev2-2025-queries.jsonl",
+      "dev3": "https://zenodo.org/records/15356599/files/dev3-2025-queries.jsonl",
+      "test": "https://zenodo.org/records/15356599/files/test-2025-queries.jsonl"
+    },
+    "qrels": {
+      "train": "https://zenodo.org/records/15356599/files/train-2025-qrel.txt",
+      "dev1": "https://zenodo.org/records/15356599/files/dev1-2025-qrel.txt",
+      "dev2": "https://zenodo.org/records/15356599/files/dev2-2025-qrel.txt",
+      "dev3": "https://zenodo.org/records/15356599/files/dev3-2025-qrel.txt",
+      "test": "https://trec.nist.gov/data/tot/test-2025-qrel.txt"
+    },
+    "ir_datasets": "",
+    "trec_webpage": {
+      "track": "https://trec-tot.github.io/guidelines",
+      "nist": "https://trec.nist.gov/data/tot2025.html"
+    }
+  },
+  "vqa": {
+    "corpus": {
+      "answer-generation": "http://www-nlpir.nist.gov/projects/tv2025/pastdata/vqa/testing.dataset.vqa.2025.csv",
+      "multiple-choice": "http://www-nlpir.nist.gov/projects/tv2025/pastdata/vqa/vqa.testing.dataset.task2.MC.csv",
+      "training": "http://www-nlpir.nist.gov/projects/tv2025/pastdata/vqa/training.data/train/vqa.2025.trainingData.zip"
+    },
+    "qrels": "http://www-nlpir.nist.gov/projects/tv2025/pastdata/vqa/vqa.gt.2025.csv",
+    "trec_webpage": "https://www-nlpir.nist.gov/projects/tv2025/vqa.html"
+  }
+}
