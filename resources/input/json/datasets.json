@@ -2739,7 +2739,7 @@
         "MS MARCO V2 (Documents)": "https://microsoft.github.io/msmarco/TREC-Deep-Learning-2021#document-ranking-dataset"
       },
       "topics": "https://www.treccast.ai/2022/",
-      "qrels": "https://trec.nist.gov/data/cast/qrels-2022.txt",
+      "qrels": "https://trec.nist.gov/data/cast/2022-qrels.txt",
       "ir_datasets": "",
       "trec_webpage": "https://trec.nist.gov/data/cast2022.html",
       "other": {}
